@@ -1,0 +1,93 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            25.0,
+            0.0,
+            6.5
+          ],
+          [
+            2308.0,
+            0.0,
+            6.5
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "y": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "lines": [
+          [
+            0.0,
+            -20.0,
+            2333.0,
+            -20.0
+          ],
+          [
+            2333.0,
+            -20.0,
+            2333.0,
+            20.0
+          ],
+          [
+            2333.0,
+            20.0,
+            0.0,
+            20.0
+          ],
+          [
+            0.0,
+            20.0,
+            0.0,
+            -20.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Loose plate",
+      "params": {
+        "building": 7.0,
+        "depth": 5.0,
+        "yield": 235.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Tie 2333 x 40 x 5",
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

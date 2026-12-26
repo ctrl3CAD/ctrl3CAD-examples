@@ -1,0 +1,129 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            6.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            -634.0,
+            855.0,
+            0.0
+          ],
+          "x": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "y": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [
+          [
+            -604.0,
+            36.0,
+            -634.0,
+            36.0,
+            -604.0,
+            6.0
+          ],
+          [
+            604.0,
+            36.0,
+            604.0,
+            6.0,
+            634.0,
+            36.0
+          ]
+        ],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "lines": [
+          [
+            -634.0,
+            855.0,
+            -634.0,
+            36.0
+          ],
+          [
+            -604.0,
+            6.0,
+            604.0,
+            6.0
+          ],
+          [
+            634.0,
+            36.0,
+            634.0,
+            855.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 7,
+      "name": "Reinforcing bar",
+      "params": {
+        "nc": -1.0
+      },
+      "sketches": [
+        5,
+        6
+      ],
+      "type": "Sweep"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Bar 12 U-shaped 1280 x 855",
+  "rollback": 7,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

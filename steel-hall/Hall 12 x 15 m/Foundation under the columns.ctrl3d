@@ -1,0 +1,207 @@
+{
+  "appearance": {
+    "material": "concrete"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            -1050.0
+          ],
+          "x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "lines": [
+          [
+            -500.0,
+            -700.0,
+            500.0,
+            -700.0
+          ],
+          [
+            500.0,
+            -700.0,
+            500.0,
+            700.0
+          ],
+          [
+            500.0,
+            700.0,
+            -500.0,
+            700.0
+          ],
+          [
+            -500.0,
+            700.0,
+            -500.0,
+            -700.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Concrete",
+      "params": {
+        "building": 21.0,
+        "depth": 1000.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            -75.0,
+            -175.0,
+            10.0
+          ],
+          [
+            75.0,
+            -175.0,
+            10.0
+          ],
+          [
+            75.0,
+            175.0,
+            10.0
+          ],
+          [
+            -75.0,
+            175.0,
+            10.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            -50.0
+          ],
+          "x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Anchor rods",
+      "params": {
+        "depth": 300.0
+      },
+      "sketches": [
+        7
+      ],
+      "type": "Cut"
+    },
+    {
+      "id": 9,
+      "name": "Sketch3",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            -75.0,
+            -175.0,
+            17.0
+          ],
+          [
+            75.0,
+            -175.0,
+            17.0
+          ],
+          [
+            75.0,
+            175.0,
+            17.0
+          ],
+          [
+            -75.0,
+            175.0,
+            17.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            -350.0
+          ],
+          "x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 10,
+      "name": "Anchor heads",
+      "params": {
+        "depth": 14.0
+      },
+      "sketches": [
+        9
+      ],
+      "type": "Cut"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Foundation under the columns",
+  "rollback": 10,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

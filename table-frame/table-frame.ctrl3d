@@ -1,0 +1,260 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -600.0,
+            -350.0,
+            600.0,
+            -350.0
+          ],
+          [
+            600.0,
+            -350.0,
+            600.0,
+            350.0
+          ],
+          [
+            600.0,
+            350.0,
+            -600.0,
+            350.0
+          ],
+          [
+            -600.0,
+            350.0,
+            -600.0,
+            -350.0
+          ]
+        ],
+        "offset": 775.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "StructuralMember1",
+      "params": {
+        "height": 50.0,
+        "miter": 1.0,
+        "profile": 0.0,
+        "trim": 1.0,
+        "wall": 3.0,
+        "width": 50.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "StructuralMember"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -600.0,
+            0.0,
+            -600.0,
+            775.0
+          ],
+          [
+            600.0,
+            0.0,
+            600.0,
+            775.0
+          ]
+        ],
+        "offset": -350.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "StructuralMember2",
+      "params": {
+        "height": 50.0,
+        "profile": 0.0,
+        "trim": 1.0,
+        "wall": 3.0,
+        "width": 50.0
+      },
+      "sketches": [
+        7
+      ],
+      "type": "StructuralMember"
+    },
+    {
+      "id": 9,
+      "name": "Sketch3",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -600.0,
+            150.0,
+            600.0,
+            150.0
+          ]
+        ],
+        "offset": -350.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 10,
+      "name": "StructuralMember3",
+      "params": {
+        "height": 50.0,
+        "profile": 0.0,
+        "trim": 1.0,
+        "wall": 3.0,
+        "width": 50.0
+      },
+      "sketches": [
+        9
+      ],
+      "type": "StructuralMember"
+    },
+    {
+      "id": 11,
+      "name": "Sketch4",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -600.0,
+            0.0,
+            -600.0,
+            775.0
+          ],
+          [
+            600.0,
+            0.0,
+            600.0,
+            775.0
+          ]
+        ],
+        "offset": 350.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 12,
+      "name": "StructuralMember4",
+      "params": {
+        "height": 50.0,
+        "profile": 0.0,
+        "trim": 1.0,
+        "wall": 3.0,
+        "width": 50.0
+      },
+      "sketches": [
+        11
+      ],
+      "type": "StructuralMember"
+    },
+    {
+      "id": 13,
+      "name": "Sketch5",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -600.0,
+            150.0,
+            600.0,
+            150.0
+          ]
+        ],
+        "offset": 350.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 14,
+      "name": "StructuralMember5",
+      "params": {
+        "height": 50.0,
+        "profile": 0.0,
+        "trim": 1.0,
+        "wall": 3.0,
+        "width": 50.0
+      },
+      "sketches": [
+        13
+      ],
+      "type": "StructuralMember"
+    },
+    {
+      "id": 15,
+      "name": "Sketch6",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -350.0,
+            150.0,
+            350.0,
+            150.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Right"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 16,
+      "name": "StructuralMember6",
+      "params": {
+        "height": 50.0,
+        "profile": 0.0,
+        "trim": 1.0,
+        "wall": 3.0,
+        "width": 50.0
+      },
+      "sketches": [
+        15
+      ],
+      "type": "StructuralMember"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Table frame",
+  "rollback": 16,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

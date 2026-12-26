@@ -1,0 +1,68 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            16.85
+          ],
+          [
+            0.0,
+            0.0,
+            13.650000000000002
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Spacer tube",
+      "params": {
+        "building": 20.0,
+        "depth": 307.73925487897486,
+        "yield": 235.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Spacer tube 33.7 x 3.2 x 308",
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

@@ -1,0 +1,244 @@
+{
+ "cutting": [
+  {
+   "bars": [
+    {
+     "cuts": [
+      {
+       "length": 1250.0,
+       "name": "1 Rectangular tube 50 x 50 x 3 - 1250"
+      },
+      {
+       "length": 1250.0,
+       "name": "1 Rectangular tube 50 x 50 x 3 - 1250"
+      },
+      {
+       "length": 1150.0,
+       "name": "2 Rectangular tube 50 x 50 x 3 - 1150"
+      },
+      {
+       "length": 1150.0,
+       "name": "2 Rectangular tube 50 x 50 x 3 - 1150"
+      },
+      {
+       "length": 750.0,
+       "name": "3 Rectangular tube 50 x 50 x 3 - 750"
+      }
+     ],
+     "length": 6000.0,
+     "rest": 435.0
+    },
+    {
+     "cuts": [
+      {
+       "length": 750.0,
+       "name": "3 Rectangular tube 50 x 50 x 3 - 750"
+      },
+      {
+       "length": 750.0,
+       "name": "4 Rectangular tube 50 x 50 x 3 - 750"
+      },
+      {
+       "length": 750.0,
+       "name": "4 Rectangular tube 50 x 50 x 3 - 750"
+      },
+      {
+       "length": 750.0,
+       "name": "4 Rectangular tube 50 x 50 x 3 - 750"
+      },
+      {
+       "length": 750.0,
+       "name": "4 Rectangular tube 50 x 50 x 3 - 750"
+      },
+      {
+       "length": 650.0,
+       "name": "5 Rectangular tube 50 x 50 x 3 - 650"
+      }
+     ],
+     "length": 6000.0,
+     "rest": 1582.0
+    }
+   ],
+   "massPerMetre": 4.245449594220263,
+   "profile": "Rectangular tube",
+   "size": "50 x 50 x 3"
+  }
+ ],
+ "mass": 41.39324048854768,
+ "rows": [
+  {
+   "angles": [
+    45.0,
+    45.0
+   ],
+   "count": 2,
+   "length": 1250.0,
+   "mass": 5.094552675513426,
+   "name": "1 Rectangular tube 50 x 50 x 3 - 1250",
+   "profile": "rect_tube",
+   "shaped": [
+    false,
+    false
+   ],
+   "size": "50 x 50 x 3"
+  },
+  {
+   "angles": [
+    90.0,
+    90.0
+   ],
+   "count": 2,
+   "length": 1150.0,
+   "mass": 4.882279647367599,
+   "name": "2 Rectangular tube 50 x 50 x 3 - 1150",
+   "profile": "rect_tube",
+   "shaped": [
+    false,
+    false
+   ],
+   "size": "50 x 50 x 3"
+  },
+  {
+   "angles": [
+    45.0,
+    45.0
+   ],
+   "count": 2,
+   "length": 750.0,
+   "mass": 2.9718223940485795,
+   "name": "3 Rectangular tube 50 x 50 x 3 - 750",
+   "profile": "rect_tube",
+   "shaped": [
+    false,
+    false
+   ],
+   "size": "50 x 50 x 3"
+  },
+  {
+   "angles": [
+    90.0,
+    90.0
+   ],
+   "count": 4,
+   "length": 750.0,
+   "mass": 3.1840954221962607,
+   "name": "4 Rectangular tube 50 x 50 x 3 - 750",
+   "profile": "rect_tube",
+   "shaped": [
+    false,
+    false
+   ],
+   "size": "50 x 50 x 3"
+  },
+  {
+   "angles": [
+    90.0,
+    90.0
+   ],
+   "count": 1,
+   "length": 650.0,
+   "mass": 2.759549365903431,
+   "name": "5 Rectangular tube 50 x 50 x 3 - 650",
+   "profile": "rect_tube",
+   "shaped": [
+    false,
+    false
+   ],
+   "size": "50 x 50 x 3"
+  }
+ ],
+ "totalLength": 9950.0,
+ "weldMetal": 0.08914961336940014,
+ "welds": [
+  {
+   "between": [
+    "1 Rectangular tube 50 x 50 x 3 - 1250",
+    "3 Rectangular tube 50 x 50 x 3 - 750"
+   ],
+   "count": 4,
+   "length": 137.58,
+   "throat": 3.0,
+   "type": "butt"
+  },
+  {
+   "between": [
+    "1 Rectangular tube 50 x 50 x 3 - 1250",
+    "4 Rectangular tube 50 x 50 x 3 - 750"
+   ],
+   "count": 4,
+   "length": 56.85,
+   "throat": 2.0,
+   "type": "fillet"
+  },
+  {
+   "between": [
+    "1 Rectangular tube 50 x 50 x 3 - 1250",
+    "4 Rectangular tube 50 x 50 x 3 - 750"
+   ],
+   "count": 4,
+   "length": 38.0,
+   "throat": 3.0,
+   "type": "butt"
+  },
+  {
+   "between": [
+    "2 Rectangular tube 50 x 50 x 3 - 1150",
+    "4 Rectangular tube 50 x 50 x 3 - 750"
+   ],
+   "count": 4,
+   "length": 113.7,
+   "throat": 2.0,
+   "type": "fillet"
+  },
+  {
+   "between": [
+    "2 Rectangular tube 50 x 50 x 3 - 1150",
+    "4 Rectangular tube 50 x 50 x 3 - 750"
+   ],
+   "count": 4,
+   "length": 76.0,
+   "throat": 3.0,
+   "type": "butt"
+  },
+  {
+   "between": [
+    "2 Rectangular tube 50 x 50 x 3 - 1150",
+    "5 Rectangular tube 50 x 50 x 3 - 650"
+   ],
+   "count": 2,
+   "length": 113.7,
+   "throat": 2.0,
+   "type": "fillet"
+  },
+  {
+   "between": [
+    "2 Rectangular tube 50 x 50 x 3 - 1150",
+    "5 Rectangular tube 50 x 50 x 3 - 650"
+   ],
+   "count": 2,
+   "length": 76.0,
+   "throat": 3.0,
+   "type": "butt"
+  },
+  {
+   "between": [
+    "3 Rectangular tube 50 x 50 x 3 - 750",
+    "4 Rectangular tube 50 x 50 x 3 - 750"
+   ],
+   "count": 4,
+   "length": 56.85,
+   "throat": 2.0,
+   "type": "fillet"
+  },
+  {
+   "between": [
+    "3 Rectangular tube 50 x 50 x 3 - 750",
+    "4 Rectangular tube 50 x 50 x 3 - 750"
+   ],
+   "count": 4,
+   "length": 38.0,
+   "throat": 3.0,
+   "type": "butt"
+  }
+ ]
+}

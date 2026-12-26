@@ -1,0 +1,22 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Import1",
+      "path": "3 Rectangular tube 50 x 50 x 3 - 750.brep",
+      "type": "Import"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "3 Rectangular tube 50 x 50 x 3 - 750",
+  "properties": {
+    "description": "50 x 50 x 3"
+  },
+  "rollback": 5,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

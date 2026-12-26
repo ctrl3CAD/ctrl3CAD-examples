@@ -1,0 +1,84 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "lines": [
+          [
+            -420.0,
+            -15.0,
+            420.0,
+            -15.0
+          ],
+          [
+            420.0,
+            -15.0,
+            420.0,
+            15.0
+          ],
+          [
+            420.0,
+            15.0,
+            -420.0,
+            15.0
+          ],
+          [
+            -420.0,
+            15.0,
+            -420.0,
+            -15.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 32.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Rail spacer 840 x 30 x 32",
+  "properties": {
+    "Description": "Rail spacer 840 x 30 x 32",
+    "Linear": "spacer"
+  },
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

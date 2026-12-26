@@ -1,0 +1,103 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            -34.0,
+            -140.0,
+            9.0
+          ],
+          [
+            34.0,
+            -140.0,
+            9.0
+          ],
+          [
+            34.0,
+            140.0,
+            9.0
+          ],
+          [
+            -34.0,
+            140.0,
+            9.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "lines": [
+          [
+            -70.0,
+            -175.0,
+            70.0,
+            -175.0
+          ],
+          [
+            70.0,
+            -175.0,
+            70.0,
+            175.0
+          ],
+          [
+            70.0,
+            175.0,
+            -70.0,
+            175.0
+          ],
+          [
+            -70.0,
+            175.0,
+            -70.0,
+            -175.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Loose plate",
+      "params": {
+        "building": 13.0,
+        "depth": 15.0,
+        "yield": 235.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Gable post's base plate",
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

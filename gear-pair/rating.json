@@ -1,0 +1,202 @@
+{
+ "files": [
+  "parts/Helical_gear_m3_z19_b15_R.ctrl3d",
+  "parts/Helical_gear_m3_z47_b15_L.ctrl3d",
+  "parts/Frame.ctrl3d",
+  "gear-pair.ctrl3dasm"
+ ],
+ "gear": {
+  "base": 55.22055550914143,
+  "body": {
+   "from": 0.0,
+   "keyway": {
+    "height": 7.0,
+    "hub_depth": 3.3,
+    "width": 8.0
+   },
+   "shaft": "Ø25 H7, keyway DIN 6885 8 x 7 (hub 8 JS9, d + t2 = 28.3)",
+   "to": 30.0
+  },
+  "designation": "Helical gear m3 z19 β15° R",
+  "form": 55.68736410500438,
+  "kind": "external",
+  "lead": 691.8763693903843,
+  "min_shift": -0.22285477114817565,
+  "pointed": false,
+  "problem": "",
+  "reference": 59.010742283374725,
+  "root": 52.71074228337473,
+  "span": {
+   "over": 23.432694284842583,
+   "teeth": 3
+  },
+  "tip": 66.21074228337473,
+  "tip_thickness": 1.8825141020655087,
+  "tooth_thickness": 5.149153261504132,
+  "transverse_module": 3.105828541230249,
+  "transverse_pressure_angle": 20.646896487046472,
+  "undercut": false,
+  "virtual_teeth": 20.90691825257728
+ },
+ "mate": {
+  "base": 136.5982162594551,
+  "body": {
+   "from": 0.0,
+   "keyway": {
+    "height": 8.0,
+    "hub_depth": 3.3,
+    "width": 12.0
+   },
+   "shaft": "Ø40 H7, keyway DIN 6885 12 x 8 (hub 12 JS9, d + t2 = 43.3)",
+   "to": 28.0
+  },
+  "designation": "Helical gear m3 z47 β15° L",
+  "form": 140.87685799731346,
+  "kind": "external",
+  "lead": 1711.4836505972667,
+  "min_shift": -2.0249088720499673,
+  "pointed": false,
+  "problem": "",
+  "reference": 145.9739414378217,
+  "root": 138.4739414378217,
+  "span": {
+   "over": 50.890187861809764,
+   "teeth": 6
+  },
+  "tip": 151.9739414378217,
+  "tip_thickness": 2.334142332462762,
+  "tooth_thickness": 4.71238898038469,
+  "transverse_module": 3.105828541230249,
+  "transverse_pressure_angle": 20.646896487046472,
+  "undercut": false,
+  "virtual_teeth": 51.717113572164855
+ },
+ "rating": {
+  "backlash": 5.329070518200751e-15,
+  "centre_distance": 103.08067082668113,
+  "clearance": [
+   0.7383289660829035,
+   0.7383289660829107
+  ],
+  "contact_ratio": 1.5108997289603059,
+  "interference": false,
+  "load": {
+   "KV": 1.0848257043986216,
+   "axial_force": 1089.7644004316664,
+   "bending_safety": [
+    6.696232123270148,
+    6.570531147049641
+   ],
+   "bending_stress": [
+    149.3377143430989,
+    152.1946974483226
+   ],
+   "contact_safety": [
+    1.8840652967073084,
+    1.8840652967073084
+   ],
+   "contact_stress": 796.150750518827,
+   "form_factor": [
+    1.350155542920778,
+    1.3913201660998058
+   ],
+   "pitch_speed": 4.480203098974656,
+   "radial_force": 1601.8919958865104,
+   "stress_factor": [
+    2.0258815150873324,
+    2.003552777801666
+   ],
+   "tangential_force": 4067.0561106908144
+  },
+  "normal_backlash": 4.8094480948039756e-15,
+  "overlap_ratio": 0.7689235006952871,
+  "problems": [],
+  "ratio": 2.473684210526316,
+  "reference_distance": 102.49234186059822,
+  "shift_sum": 0.2,
+  "total_ratio": 2.279823229655593,
+  "warnings": [],
+  "working_pressure_angle": 21.497999782161525
+ },
+ "table": [
+  [
+   "Normal module mn",
+   "3"
+  ],
+  [
+   "Number of teeth z",
+   "19"
+  ],
+  [
+   "Basic rack profile",
+   "ISO 53"
+  ],
+  [
+   "Pressure angle αn",
+   "20°"
+  ],
+  [
+   "Helix angle β",
+   "15°"
+  ],
+  [
+   "Helix hand",
+   "right"
+  ],
+  [
+   "Profile shift coefficient x",
+   "0.2"
+  ],
+  [
+   "Reference diameter d",
+   "59.011"
+  ],
+  [
+   "Tip diameter da",
+   "66.211"
+  ],
+  [
+   "Root diameter df",
+   "52.711"
+  ],
+  [
+   "Span over k teeth Wk (k = 3)",
+   "23.433"
+  ],
+  [
+   "Accuracy grade ISO 1328-1",
+   "7"
+  ],
+  [
+   "Bore",
+   "Ø25 H7"
+  ],
+  [
+   "Keyway DIN 6885 b / d + t2",
+   "8 JS9 / 28.3"
+  ],
+  [
+   "Mating gear: number of teeth",
+   "47"
+  ]
+ ],
+ "train": {
+  "input": "Pinion",
+  "joints": [
+   {
+    "driver": null,
+    "name": "Pinion",
+    "ratio": 1.0,
+    "slides": false
+   },
+   {
+    "driver": "Pinion",
+    "name": "Wheel",
+    "ratio": -0.40425531914893614,
+    "slides": false
+   }
+  ],
+  "output": "Wheel",
+  "ratio": -2.473684210526316
+ }
+}

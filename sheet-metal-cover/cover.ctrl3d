@@ -1,0 +1,212 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            0.0,
+            0.0,
+            200.0,
+            0.0
+          ],
+          [
+            200.0,
+            0.0,
+            200.0,
+            120.0
+          ],
+          [
+            200.0,
+            120.0,
+            0.0,
+            120.0
+          ],
+          [
+            0.0,
+            120.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "BaseFlange1",
+      "params": {
+        "radius": 2.0,
+        "thickness": 1.5
+      },
+      "sketches": [
+        5
+      ],
+      "type": "BaseFlange"
+    },
+    {
+      "id": 7,
+      "name": "EdgeFlange1",
+      "params": {
+        "ax": 0.0,
+        "ay": 0.0,
+        "bx": 200.0,
+        "by": 0.0,
+        "height": 40.0,
+        "radius": 2.0
+      },
+      "type": "EdgeFlange"
+    },
+    {
+      "id": 8,
+      "name": "EdgeFlange2",
+      "params": {
+        "ax": 200.0,
+        "ay": 0.0,
+        "bx": 200.0,
+        "by": 120.0,
+        "height": 40.0,
+        "radius": 2.0
+      },
+      "type": "EdgeFlange"
+    },
+    {
+      "id": 9,
+      "name": "EdgeFlange3",
+      "params": {
+        "ax": 200.0,
+        "ay": 120.0,
+        "bx": 0.0,
+        "by": 120.0,
+        "height": 40.0,
+        "radius": 2.0
+      },
+      "type": "EdgeFlange"
+    },
+    {
+      "id": 10,
+      "name": "EdgeFlange4",
+      "params": {
+        "ax": 0.0,
+        "ay": 120.0,
+        "bx": 0.0,
+        "by": 0.0,
+        "height": 40.0,
+        "radius": 2.0
+      },
+      "type": "EdgeFlange"
+    },
+    {
+      "id": 11,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            20.0,
+            20.0,
+            2.7
+          ],
+          [
+            20.0,
+            100.0,
+            2.7
+          ],
+          [
+            180.0,
+            20.0,
+            2.7
+          ],
+          [
+            180.0,
+            100.0,
+            2.7
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 12,
+      "name": "Cut1",
+      "params": {
+        "depth": 5.0,
+        "sketch": 11.0,
+        "through": 1.0
+      },
+      "type": "Cut"
+    },
+    {
+      "id": 13,
+      "name": "Sketch3",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            70.0,
+            40.0,
+            130.0,
+            40.0
+          ],
+          [
+            130.0,
+            40.0,
+            130.0,
+            80.0
+          ],
+          [
+            130.0,
+            80.0,
+            70.0,
+            80.0
+          ],
+          [
+            70.0,
+            80.0,
+            70.0,
+            40.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 14,
+      "name": "Form1",
+      "params": {
+        "depth": 4.0,
+        "radius": 1.5
+      },
+      "sketches": [
+        13
+      ],
+      "type": "Form"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Cover",
+  "rollback": 14,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

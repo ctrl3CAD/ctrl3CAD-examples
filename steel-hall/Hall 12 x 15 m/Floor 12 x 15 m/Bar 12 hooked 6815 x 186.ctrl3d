@@ -1,0 +1,115 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            6.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            -3407.5,
+            0.0,
+            0.0
+          ],
+          "x": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "y": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [
+          [
+            3371.5,
+            30.0,
+            3371.5,
+            0.0,
+            3401.5,
+            30.000000000000004
+          ]
+        ],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "lines": [
+          [
+            -3407.5,
+            0.0,
+            3371.5,
+            0.0
+          ],
+          [
+            3401.5,
+            30.000000000000004,
+            3401.5,
+            180.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 7,
+      "name": "Reinforcing bar",
+      "params": {
+        "nc": -1.0
+      },
+      "sketches": [
+        5,
+        6
+      ],
+      "type": "Sweep"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Bar 12 hooked 6815 x 186",
+  "rollback": 7,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

@@ -1,0 +1,211 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "y": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "lines": [
+          [
+            -35.0,
+            -28.0,
+            35.0,
+            -28.0
+          ],
+          [
+            35.0,
+            -28.0,
+            35.0,
+            -13.600000000000001
+          ],
+          [
+            35.0,
+            -13.600000000000001,
+            22.400000000000002,
+            -13.600000000000001
+          ],
+          [
+            22.400000000000002,
+            -13.600000000000001,
+            22.400000000000002,
+            20.0
+          ],
+          [
+            22.400000000000002,
+            20.0,
+            -22.400000000000002,
+            20.0
+          ],
+          [
+            -22.400000000000002,
+            20.0,
+            -22.400000000000002,
+            -13.600000000000001
+          ],
+          [
+            -22.400000000000002,
+            -13.600000000000001,
+            -35.0,
+            -13.600000000000001
+          ],
+          [
+            -35.0,
+            -13.600000000000001,
+            -35.0,
+            -28.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 27.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            7.8
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            27.0,
+            0.0
+          ],
+          "x": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "y": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Cut1",
+      "params": {
+        "depth": 27.0
+      },
+      "sketches": [
+        7
+      ],
+      "type": "Cut"
+    },
+    {
+      "id": 9,
+      "name": "Sketch3",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            13.5,
+            -27.0,
+            2.75
+          ],
+          [
+            13.5,
+            27.0,
+            2.75
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            -13.600000000000001,
+            0.0,
+            0.0
+          ],
+          "x": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 10,
+      "name": "Cut2",
+      "params": {
+        "depth": 14.899999999999999
+      },
+      "sketches": [
+        9
+      ],
+      "type": "Cut"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Screw support, fixed (BK15), angular contact pair, lock nut",
+  "properties": {
+    "Centre height": "28 mm",
+    "Description": "Screw support, fixed (BK15), angular contact pair, lock nut",
+    "Journal": "d15",
+    "Linear": "support fixed 15"
+  },
+  "rollback": 10,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

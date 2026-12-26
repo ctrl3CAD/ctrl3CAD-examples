@@ -1,0 +1,153 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "lines": [
+          [
+            0.0,
+            0.0,
+            5.5,
+            0.0
+          ],
+          [
+            5.5,
+            0.0,
+            6.0,
+            0.5
+          ],
+          [
+            6.0,
+            0.5,
+            6.0,
+            29.0
+          ],
+          [
+            6.0,
+            29.0,
+            7.5,
+            29.0
+          ],
+          [
+            7.5,
+            29.0,
+            7.5,
+            71.0
+          ],
+          [
+            7.5,
+            71.0,
+            9.5,
+            71.0
+          ],
+          [
+            9.5,
+            71.0,
+            10.0,
+            71.5
+          ],
+          [
+            10.0,
+            71.5,
+            10.0,
+            780.5
+          ],
+          [
+            10.0,
+            780.5,
+            9.5,
+            781.0
+          ],
+          [
+            9.5,
+            781.0,
+            7.5,
+            781.0
+          ],
+          [
+            7.5,
+            781.0,
+            7.5,
+            810.5
+          ],
+          [
+            7.5,
+            810.5,
+            7.0,
+            811.0
+          ],
+          [
+            7.0,
+            811.0,
+            0.0,
+            811.0
+          ],
+          [
+            0.0,
+            811.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Revolve1",
+      "params": {
+        "angle": 360.0,
+        "axisDirX": 0.0,
+        "axisDirY": 1.0,
+        "axisX": 0.0,
+        "axisY": 0.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Revolve"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Ball screw 20 x 10 (2010), L = 811, ends for fixed and floating supports",
+  "properties": {
+    "Ball track": "plain (the maker's model has it)",
+    "Description": "Ball screw 20 x 10 (2010), L = 811, ends for fixed and floating supports",
+    "Dynamic load rating Ca": "13.52 kN",
+    "Journals": "drive d12, supports d15",
+    "Linear": "screw 20",
+    "Static load rating C0a": "23.66 kN",
+    "Thread length": "710 mm"
+  },
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

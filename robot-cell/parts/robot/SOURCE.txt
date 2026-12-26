@@ -1,0 +1,2 @@
+The robot's shapes: ros-industrial/kuka_experimental, Apache License 2.0.
+https://github.com/ros-industrial/kuka_experimental

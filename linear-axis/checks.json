@@ -1,0 +1,165 @@
+{
+ "guide": {
+  "hours": 110984879.0,
+  "lifeKm": 47945468.0,
+  "loads": [
+   150.0,
+   150.0,
+   150.0,
+   150.0
+  ],
+  "maxLoad": 150.0,
+  "staticSafety": 185.1,
+  "warnings": []
+ },
+ "height": 77.0,
+ "joints": 9,
+ "model": {
+  "components": 21,
+  "errors": [],
+  "exactKernel": true,
+  "hasBody": true,
+  "massGrams": 24912.234785355868,
+  "triangles": 38268,
+  "volume": 3799149.0163783142
+ },
+ "name": "X",
+ "parts": [
+  {
+   "count": 2,
+   "name": "Rail spacer 840 x 30 x 32"
+  },
+  {
+   "count": 2,
+   "name": "Profile rail 20, L = 840 (holes 60, E = 30)"
+  },
+  {
+   "count": 4,
+   "name": "Ball carriage, flanged, size 20"
+  },
+  {
+   "count": 1,
+   "name": "Table plate 213.5 x 272 x 15"
+  },
+  {
+   "count": 1,
+   "name": "Ball screw 20 x 10 (2010), L = 811, ends for fixed and floating supports"
+  },
+  {
+   "count": 1,
+   "name": "Screw support, fixed (BK15), angular contact pair, lock nut"
+  },
+  {
+   "count": 1,
+   "name": "Screw support, floating (BF15), deep groove bearing"
+  },
+  {
+   "count": 1,
+   "name": "Ball nut, flanged (DIN 69051), 20 x 10"
+  },
+  {
+   "count": 1,
+   "name": "Nut bracket 20 x 68 x 63, bore 37"
+  },
+  {
+   "count": 1,
+   "name": "Switching flag 40 x 3 x 18"
+  },
+  {
+   "count": 2,
+   "name": "Inductive sensor M12, flush, Sn 2 mm, PNP NC"
+  },
+  {
+   "count": 3,
+   "name": "Sensor bracket 5 x 20 x 68, bore 12.5"
+  },
+  {
+   "count": 1,
+   "name": "Inductive sensor M12, flush, Sn 2 mm, PNP NO"
+  }
+ ],
+ "partsSaved": 13,
+ "problems": [],
+ "railLength": 840.0,
+ "raise": 32.0,
+ "screw": {
+  "allowedSpeed": 3180.0,
+  "bucklingLoad": 8618.0,
+  "criticalSpeed": 3975.0,
+  "hours": 264845487.0,
+  "power": 22.2,
+  "rpm": 2400.0,
+  "torque": 0.09,
+  "warnings": []
+ },
+ "screwLength": 811.0,
+ "sensors": {
+  "axis": "X",
+  "cam": 40.0,
+  "hard": [
+   -20.0,
+   640.0
+  ],
+  "sensors": [
+   {
+    "at": -34.0,
+    "component": "X: Inductive sensor M12, flush, Sn 2 mm, PNP NC -B1",
+    "gap": 1.0,
+    "margin": -4.2,
+    "offMinus": -61.4,
+    "offPlus": -6.6,
+    "onMinus": -8.2,
+    "onPlus": -59.8,
+    "pulse": 130.0,
+    "reaches": true,
+    "role": "limit-",
+    "stop": -24.2,
+    "tag": "-B1",
+    "type": "inductive"
+   },
+   {
+    "at": -10.0,
+    "component": "X: Inductive sensor M12, flush, Sn 2 mm, PNP NO -B2",
+    "gap": 1.0,
+    "offMinus": -37.4,
+    "offPlus": 17.4,
+    "onMinus": 15.8,
+    "onPlus": -35.8,
+    "pulse": 130.0,
+    "reaches": true,
+    "role": "home",
+    "tag": "-B2",
+    "type": "inductive"
+   },
+   {
+    "at": 634.0,
+    "component": "X: Inductive sensor M12, flush, Sn 2 mm, PNP NC -B3",
+    "gap": 1.0,
+    "margin": 15.8,
+    "offMinus": 606.6,
+    "offPlus": 661.4,
+    "onMinus": 659.8,
+    "onPlus": 608.2,
+    "pulse": 130.0,
+    "reaches": true,
+    "role": "limit+",
+    "stop": 624.2,
+    "tag": "-B3",
+    "type": "inductive"
+   }
+  ],
+  "soft": [
+   0.0,
+   600.0
+  ],
+  "stoppingDistance": 16.0,
+  "warnings": [
+   "-B1 (limit-): the axis stops 4.2 mm past its end: move it in or brake harder"
+  ]
+ },
+ "span": 748.5,
+ "table": [
+  213.5,
+  272.0
+ ]
+}

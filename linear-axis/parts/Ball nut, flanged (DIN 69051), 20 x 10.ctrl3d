@@ -1,0 +1,188 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "lines": [
+          [
+            10.5,
+            0.0,
+            17.5,
+            0.0
+          ],
+          [
+            17.5,
+            0.0,
+            18.0,
+            0.5
+          ],
+          [
+            18.0,
+            0.5,
+            18.0,
+            40.0
+          ],
+          [
+            18.0,
+            40.0,
+            28.5,
+            40.0
+          ],
+          [
+            28.5,
+            40.0,
+            29.0,
+            40.5
+          ],
+          [
+            29.0,
+            40.5,
+            29.0,
+            50.0
+          ],
+          [
+            29.0,
+            50.0,
+            10.5,
+            50.0
+          ],
+          [
+            10.5,
+            50.0,
+            10.5,
+            0.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Revolve1",
+      "params": {
+        "angle": 360.0,
+        "axisDirX": 0.0,
+        "axisDirY": 1.0,
+        "axisX": 0.0,
+        "axisY": 0.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Revolve"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            20.35159698893431,
+            -11.749999999999998,
+            3.3
+          ],
+          [
+            1.43895998899814e-15,
+            -23.5,
+            3.3
+          ],
+          [
+            -20.35159698893431,
+            -11.749999999999998,
+            3.3
+          ],
+          [
+            -20.351596988934308,
+            11.750000000000002,
+            3.3
+          ],
+          [
+            -4.3168799669944195e-15,
+            23.5,
+            3.3
+          ],
+          [
+            20.3515969889343,
+            11.75000000000001,
+            3.3
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "frame": {
+          "origin": [
+            0.0,
+            50.0,
+            0.0
+          ],
+          "x": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "y": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Cut1",
+      "params": {
+        "depth": 10.5
+      },
+      "sketches": [
+        7
+      ],
+      "type": "Cut"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Ball nut, flanged (DIN 69051), 20 x 10",
+  "properties": {
+    "Description": "Ball nut, flanged (DIN 69051), 20 x 10",
+    "Dynamic load rating Ca": "13.52 kN",
+    "Flange": "D 58, 6 holes d6.6 on 47",
+    "Linear": "nut 20",
+    "Static load rating C0a": "23.66 kN"
+  },
+  "rollback": 8,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

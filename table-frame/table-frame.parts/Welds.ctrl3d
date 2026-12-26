@@ -1,0 +1,19 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Import1",
+      "path": "Welds.brep",
+      "type": "Import"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Welds",
+  "rollback": 5,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

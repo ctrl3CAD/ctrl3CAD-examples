@@ -1,0 +1,725 @@
+{
+  "components": [
+    {
+      "id": 1,
+      "name": "X: Rail spacer 840 x 30 x 32",
+      "path": "parts/Rail spacer 840 x 30 x 32.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        420.25,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -94.5
+      ]
+    },
+    {
+      "id": 2,
+      "name": "X: Profile rail 20, L = 840 (holes 60, E = 30)",
+      "path": "parts/Profile rail 20, L = 840 (holes 60, E = 30).ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        1.0,
+        0.0,
+        32.0,
+        0.0,
+        0.0,
+        1.0,
+        -94.5
+      ]
+    },
+    {
+      "id": 3,
+      "name": "X: Ball carriage, flanged, size 20 [moving]",
+      "path": "parts/Ball carriage, flanged, size 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        59.0,
+        0.0,
+        1.0,
+        0.0,
+        32.0,
+        0.0,
+        0.0,
+        1.0,
+        -94.5
+      ]
+    },
+    {
+      "id": 4,
+      "name": "X: Ball carriage, flanged, size 20 [moving]",
+      "path": "parts/Ball carriage, flanged, size 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        175.0,
+        0.0,
+        1.0,
+        0.0,
+        32.0,
+        0.0,
+        0.0,
+        1.0,
+        -94.5
+      ]
+    },
+    {
+      "id": 5,
+      "name": "X: Rail spacer 840 x 30 x 32",
+      "path": "parts/Rail spacer 840 x 30 x 32.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        420.25,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        94.5
+      ]
+    },
+    {
+      "id": 6,
+      "name": "X: Profile rail 20, L = 840 (holes 60, E = 30)",
+      "path": "parts/Profile rail 20, L = 840 (holes 60, E = 30).ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        1.0,
+        0.0,
+        32.0,
+        0.0,
+        0.0,
+        1.0,
+        94.5
+      ]
+    },
+    {
+      "id": 7,
+      "name": "X: Ball carriage, flanged, size 20 [moving]",
+      "path": "parts/Ball carriage, flanged, size 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        59.0,
+        0.0,
+        1.0,
+        0.0,
+        32.0,
+        0.0,
+        0.0,
+        1.0,
+        94.5
+      ]
+    },
+    {
+      "id": 8,
+      "name": "X: Ball carriage, flanged, size 20 [moving]",
+      "path": "parts/Ball carriage, flanged, size 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        175.0,
+        0.0,
+        1.0,
+        0.0,
+        32.0,
+        0.0,
+        0.0,
+        1.0,
+        94.5
+      ]
+    },
+    {
+      "id": 9,
+      "name": "X: Table plate 213.5 x 272 x 15 [moving]",
+      "path": "parts/Table plate 213.5 x 272 x 15.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        117.0,
+        0.0,
+        1.0,
+        0.0,
+        62.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 10,
+      "name": "X: Ball screw 20 x 10 (2010), L = 811, ends for fixed and floating supports",
+      "path": "parts/Ball screw 20 x 10 (2010), L = 811, ends for fixed and floating supports.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -34.0,
+        1.0,
+        0.0,
+        0.0,
+        28.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 11,
+      "name": "X: Screw support, fixed (BK15), angular contact pair, lock nut",
+      "path": "parts/Screw support, fixed (BK15), angular contact pair, lock nut.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        28.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 12,
+      "name": "X: Screw support, floating (BF15), deep groove bearing",
+      "path": "parts/Screw support, floating (BF15), deep groove bearing.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        752.0,
+        1.0,
+        0.0,
+        0.0,
+        28.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 13,
+      "name": "X: Ball nut, flanged (DIN 69051), 20 x 10 [moving]",
+      "path": "parts/Ball nut, flanged (DIN 69051), 20 x 10.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        57.0,
+        1.0,
+        0.0,
+        0.0,
+        28.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 14,
+      "name": "X: Nut bracket 20 x 68 x 63, bore 37 [moving]",
+      "path": "parts/Nut bracket 20 x 68 x 63, bore 37.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        117.0,
+        0.0,
+        1.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 15,
+      "name": "X: Switching flag 40 x 3 x 18 [moving]",
+      "path": "parts/Switching flag 40 x 3 x 18.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        117.0,
+        0.0,
+        1.0,
+        0.0,
+        44.0,
+        0.0,
+        0.0,
+        1.0,
+        134.5
+      ]
+    },
+    {
+      "id": 16,
+      "name": "X: Inductive sensor M12, flush, Sn 2 mm, PNP NC -B1",
+      "path": "parts/Inductive sensor M12, flush, Sn 2 mm, PNP NC.ctrl3d",
+      "placement": [
+        6.123233995736766e-17,
+        0.0,
+        1.0,
+        83.0,
+        0.0,
+        1.0,
+        0.0,
+        53.0,
+        -1.0,
+        0.0,
+        6.123233995736766e-17,
+        137.0
+      ]
+    },
+    {
+      "id": 17,
+      "name": "X: Sensor bracket 5 x 20 x 68, bore 12.5",
+      "path": "parts/Sensor bracket 5 x 20 x 68, bore 12.5.ctrl3d",
+      "placement": [
+        6.123233995736766e-17,
+        0.0,
+        1.0,
+        83.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        6.123233995736766e-17,
+        154.75
+      ]
+    },
+    {
+      "id": 18,
+      "name": "X: Inductive sensor M12, flush, Sn 2 mm, PNP NO -B2",
+      "path": "parts/Inductive sensor M12, flush, Sn 2 mm, PNP NO.ctrl3d",
+      "placement": [
+        6.123233995736766e-17,
+        0.0,
+        1.0,
+        107.0,
+        0.0,
+        1.0,
+        0.0,
+        53.0,
+        -1.0,
+        0.0,
+        6.123233995736766e-17,
+        137.0
+      ]
+    },
+    {
+      "id": 19,
+      "name": "X: Sensor bracket 5 x 20 x 68, bore 12.5",
+      "path": "parts/Sensor bracket 5 x 20 x 68, bore 12.5.ctrl3d",
+      "placement": [
+        6.123233995736766e-17,
+        0.0,
+        1.0,
+        107.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        6.123233995736766e-17,
+        154.75
+      ]
+    },
+    {
+      "id": 20,
+      "name": "X: Inductive sensor M12, flush, Sn 2 mm, PNP NC -B3",
+      "path": "parts/Inductive sensor M12, flush, Sn 2 mm, PNP NC.ctrl3d",
+      "placement": [
+        6.123233995736766e-17,
+        0.0,
+        1.0,
+        751.0,
+        0.0,
+        1.0,
+        0.0,
+        53.0,
+        -1.0,
+        0.0,
+        6.123233995736766e-17,
+        137.0
+      ]
+    },
+    {
+      "id": 21,
+      "name": "X: Sensor bracket 5 x 20 x 68, bore 12.5",
+      "path": "parts/Sensor bracket 5 x 20 x 68, bore 12.5.ctrl3d",
+      "placement": [
+        6.123233995736766e-17,
+        0.0,
+        1.0,
+        751.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        6.123233995736766e-17,
+        154.75
+      ]
+    }
+  ],
+  "features": [],
+  "format": "ctrl3d",
+  "joints": [
+    {
+      "base": 2,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "high": 600.0,
+      "id": 1,
+      "low": 0.0,
+      "moving": 9,
+      "name": "X",
+      "point": [
+        116.75,
+        30.0,
+        94.5
+      ],
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        116.75,
+        0.0,
+        1.0,
+        0.0,
+        30.0,
+        0.0,
+        0.0,
+        1.0,
+        94.5
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    },
+    {
+      "base": 9,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "high": 0.0,
+      "id": 2,
+      "low": 0.0,
+      "moving": 3,
+      "name": "Ball carriage, flanged, size 20",
+      "point": [
+        -58.0,
+        -30.0,
+        -94.5
+      ],
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        -58.0,
+        0.0,
+        1.0,
+        0.0,
+        -30.0,
+        0.0,
+        0.0,
+        1.0,
+        -94.5
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    },
+    {
+      "base": 9,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "high": 0.0,
+      "id": 3,
+      "low": 0.0,
+      "moving": 4,
+      "name": "Ball carriage, flanged, size 20",
+      "point": [
+        58.0,
+        -30.0,
+        -94.5
+      ],
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        58.0,
+        0.0,
+        1.0,
+        0.0,
+        -30.0,
+        0.0,
+        0.0,
+        1.0,
+        -94.5
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    },
+    {
+      "base": 9,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "high": 0.0,
+      "id": 4,
+      "low": 0.0,
+      "moving": 7,
+      "name": "Ball carriage, flanged, size 20",
+      "point": [
+        -58.0,
+        -30.0,
+        94.5
+      ],
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        -58.0,
+        0.0,
+        1.0,
+        0.0,
+        -30.0,
+        0.0,
+        0.0,
+        1.0,
+        94.5
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    },
+    {
+      "base": 9,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "high": 0.0,
+      "id": 5,
+      "low": 0.0,
+      "moving": 8,
+      "name": "Ball carriage, flanged, size 20",
+      "point": [
+        58.0,
+        -30.0,
+        94.5
+      ],
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        58.0,
+        0.0,
+        1.0,
+        0.0,
+        -30.0,
+        0.0,
+        0.0,
+        1.0,
+        94.5
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    },
+    {
+      "base": 9,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "high": 0.0,
+      "id": 6,
+      "low": 0.0,
+      "moving": 13,
+      "name": "Ball nut, flanged (DIN 69051), 20 x 10",
+      "point": [
+        -60.0,
+        -34.0,
+        0.0
+      ],
+      "rest": [
+        0.0,
+        1.0,
+        0.0,
+        -60.0,
+        1.0,
+        0.0,
+        0.0,
+        -34.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    },
+    {
+      "base": 9,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "high": 0.0,
+      "id": 7,
+      "low": 0.0,
+      "moving": 14,
+      "name": "Nut bracket 20 x 68 x 63, bore 37",
+      "point": [
+        0.0,
+        -63.0,
+        0.0
+      ],
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -63.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    },
+    {
+      "base": 9,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "high": 0.0,
+      "id": 8,
+      "low": 0.0,
+      "moving": 15,
+      "name": "Switching flag 40 x 3 x 18",
+      "point": [
+        0.0,
+        -18.0,
+        134.5
+      ],
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -18.0,
+        0.0,
+        0.0,
+        1.0,
+        134.5
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    },
+    {
+      "base": 2,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "driver": 1,
+      "high": 1000000000.0,
+      "id": 9,
+      "low": -1000000000.0,
+      "moving": 10,
+      "name": "X screw",
+      "offset": 0.0,
+      "point": [
+        -34.25,
+        -4.0,
+        94.5
+      ],
+      "ratio": 36.0,
+      "rest": [
+        0.0,
+        1.0,
+        0.0,
+        -34.25,
+        1.0,
+        0.0,
+        0.0,
+        -4.0,
+        0.0,
+        0.0,
+        -1.0,
+        94.5
+      ],
+      "type": "Revolute",
+      "value": 0.0
+    }
+  ],
+  "name": "Linear axis",
+  "properties": {
+    "Axis X": "axis|X\nsize|20|flange|0\nrails|2|2|0|0\nstroke|600\nscrew|20|10\nload|600|0|0|0.4|6\nat|0|0|0\ndir|x\nsensors|1|5\n",
+    "Sensors X": "axis|X\ncam|40|steel\nsoft|0|600\nhard|-20|640\nmove|0.4|5|10\nsensor|limit-|-34|1|-B1|X: Inductive sensor M12, flush, Sn 2 mm, PNP NC -B1|inductive|flush|PNP NC|H=0.1|Sn=2|d=12|f=1000|toff=0.5|ton=0.5\nsensor|home|-10|1|-B2|X: Inductive sensor M12, flush, Sn 2 mm, PNP NO -B2|inductive|flush|PNP NO|H=0.1|Sn=2|d=12|f=1000|toff=0.5|ton=0.5\nsensor|limit+|634|1|-B3|X: Inductive sensor M12, flush, Sn 2 mm, PNP NC -B3|inductive|flush|PNP NC|H=0.1|Sn=2|d=12|f=1000|toff=0.5|ton=0.5\n"
+  },
+  "rollback": 4,
+  "type": "Assembly",
+  "units": "mm",
+  "version": 1
+}

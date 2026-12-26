@@ -1,0 +1,369 @@
+{
+  "drawing": {
+    "nextAnnotationId": 13,
+    "nextViewId": 5,
+    "sheets": [
+      {
+        "annotations": [
+          {
+            "anchors": [
+              1,
+              1
+            ],
+            "id": 1,
+            "kind": "horizontal",
+            "place": [
+              0.0,
+              -10.0
+            ],
+            "points": [
+              [
+                -80.0,
+                0.0
+              ],
+              [
+                80.0,
+                0.0
+              ]
+            ],
+            "view": 1
+          },
+          {
+            "anchors": [
+              1,
+              1
+            ],
+            "id": 2,
+            "kind": "vertical",
+            "place": [
+              90.0,
+              25.0
+            ],
+            "points": [
+              [
+                -80.0,
+                0.0
+              ],
+              [
+                40.0,
+                50.0
+              ]
+            ],
+            "view": 1
+          },
+          {
+            "anchors": [
+              1,
+              1
+            ],
+            "id": 3,
+            "kind": "horizontal",
+            "place": [
+              0.0,
+              -60.0
+            ],
+            "points": [
+              [
+                -80.0,
+                -50.0
+              ],
+              [
+                80.0,
+                -50.0
+              ]
+            ],
+            "view": 2
+          },
+          {
+            "anchors": [
+              1,
+              1
+            ],
+            "id": 4,
+            "kind": "vertical",
+            "place": [
+              90.0,
+              0.0
+            ],
+            "points": [
+              [
+                -80.0,
+                -50.0
+              ],
+              [
+                -80.0,
+                50.0
+              ]
+            ],
+            "view": 2
+          },
+          {
+            "centre": [
+              -64.0,
+              -34.0
+            ],
+            "id": 5,
+            "kind": "diameter",
+            "place": [
+              -51.979184719828694,
+              -21.979184719828694
+            ],
+            "points": [],
+            "prefix": "4× ",
+            "radius": 9.0,
+            "view": 2
+          },
+          {
+            "centre": [
+              -64.0,
+              -34.0
+            ],
+            "id": 6,
+            "kind": "diameter",
+            "place": [
+              -54.45405845398161,
+              -43.5459415460184
+            ],
+            "points": [],
+            "prefix": "4× ",
+            "radius": 5.5,
+            "view": 2
+          },
+          {
+            "centre": [
+              0.0,
+              0.0
+            ],
+            "id": 7,
+            "kind": "diameter",
+            "place": [
+              18.38477631085024,
+              18.384776310850235
+            ],
+            "points": [],
+            "radius": 18.0,
+            "view": 2
+          },
+          {
+            "centre": [
+              0.0,
+              0.0
+            ],
+            "id": 8,
+            "kind": "diameter",
+            "place": [
+              -33.94112549695428,
+              33.941125496954285
+            ],
+            "points": [],
+            "radius": 40.0,
+            "view": 2
+          },
+          {
+            "centre": [
+              -16.500000000000014,
+              -28.578838324886465
+            ],
+            "id": 9,
+            "kind": "diameter",
+            "place": [
+              -9.104582307604272,
+              -35.974256017282215
+            ],
+            "points": [],
+            "prefix": "6× ",
+            "radius": 2.4587000000000003,
+            "text": "M6",
+            "view": 2
+          },
+          {
+            "centre": [
+              0.0,
+              0.0
+            ],
+            "id": 10,
+            "kind": "diameter",
+            "place": [
+              38.97114317029974,
+              22.499999999999996
+            ],
+            "points": [],
+            "radius": 26.0,
+            "view": 2
+          },
+          {
+            "anchors": [
+              1,
+              1
+            ],
+            "id": 11,
+            "kind": "horizontal",
+            "place": [
+              0.0,
+              -10.0
+            ],
+            "points": [
+              [
+                -50.0,
+                0.0
+              ],
+              [
+                50.0,
+                0.0
+              ]
+            ],
+            "view": 3
+          },
+          {
+            "anchors": [
+              1,
+              1
+            ],
+            "id": 12,
+            "kind": "vertical",
+            "place": [
+              60.0,
+              25.0
+            ],
+            "points": [
+              [
+                50.0,
+                0.0
+              ],
+              [
+                -40.0,
+                50.0
+              ]
+            ],
+            "view": 3
+          }
+        ],
+        "format": "A3",
+        "landscape": true,
+        "name": "Sheet1",
+        "projection": "first_angle",
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "standard": "ISO",
+        "titleBlock": {
+          "captions": {},
+          "fields": {
+            "number": "EX-001",
+            "title": "Bearing housing 6205"
+          }
+        },
+        "views": [
+          {
+            "centreLines": true,
+            "centreMarks": true,
+            "eye": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "hiddenLines": false,
+            "id": 1,
+            "name": "Front",
+            "position": [
+              148.33333333333334,
+              216.66666666666669
+            ],
+            "right": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "scale": 0.0,
+            "source": "bearing-housing.ctrl3d",
+            "tangentLines": true
+          },
+          {
+            "centreLines": true,
+            "centreMarks": true,
+            "eye": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "hiddenLines": false,
+            "id": 2,
+            "name": "Top",
+            "offset": 90.33333333333333,
+            "parent": 1,
+            "position": [
+              0.0,
+              0.0
+            ],
+            "right": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "scale": 0.0,
+            "side": "below",
+            "tangentLines": true
+          },
+          {
+            "centreLines": true,
+            "centreMarks": true,
+            "eye": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "hiddenLines": false,
+            "id": 3,
+            "name": "Left",
+            "offset": 163.33333333333334,
+            "parent": 1,
+            "position": [
+              0.0,
+              0.0
+            ],
+            "right": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "scale": 0.0,
+            "side": "right",
+            "tangentLines": true
+          },
+          {
+            "centreLines": true,
+            "centreMarks": true,
+            "eye": [
+              0.5773502691896258,
+              0.5773502691896258,
+              0.5773502691896258
+            ],
+            "hiddenLines": false,
+            "id": 4,
+            "name": "Isometric",
+            "position": [
+              311.6666666666667,
+              126.33333333333336
+            ],
+            "right": [
+              0.7071067811865476,
+              0.0,
+              -0.7071067811865476
+            ],
+            "scale": 0.5,
+            "source": "bearing-housing.ctrl3d",
+            "tangentLines": true
+          }
+        ]
+      }
+    ]
+  },
+  "features": [],
+  "format": "ctrl3d",
+  "name": "Bearing housing",
+  "rollback": 0,
+  "type": "Drawing",
+  "units": "mm",
+  "version": 1
+}

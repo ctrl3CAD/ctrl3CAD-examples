@@ -1,0 +1,251 @@
+{
+  "components": [
+    {
+      "fixed": true,
+      "id": 1,
+      "name": "1 Rectangular tube 50 x 50 x 3 - 1250 <1>",
+      "path": "table-frame.parts/1 Rectangular tube 50 x 50 x 3 - 1250.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        775.0,
+        -6.123233995736766e-17,
+        0.0,
+        1.0,
+        350.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 2,
+      "name": "1 Rectangular tube 50 x 50 x 3 - 1250 <2>",
+      "path": "table-frame.parts/1 Rectangular tube 50 x 50 x 3 - 1250.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        -6.123233995736766e-17,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        775.0,
+        6.123233995736766e-17,
+        0.0,
+        -1.0,
+        -350.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 3,
+      "name": "2 Rectangular tube 50 x 50 x 3 - 1150 <1>",
+      "path": "table-frame.parts/2 Rectangular tube 50 x 50 x 3 - 1150.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        0.0,
+        6.123233995736766e-17,
+        0.0,
+        -1.0,
+        150.0,
+        0.0,
+        1.0,
+        0.0,
+        -350.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 4,
+      "name": "2 Rectangular tube 50 x 50 x 3 - 1150 <2>",
+      "path": "table-frame.parts/2 Rectangular tube 50 x 50 x 3 - 1150.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        0.0,
+        6.123233995736766e-17,
+        0.0,
+        -1.0,
+        150.0,
+        0.0,
+        1.0,
+        0.0,
+        350.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 5,
+      "name": "3 Rectangular tube 50 x 50 x 3 - 750 <1>",
+      "path": "table-frame.parts/3 Rectangular tube 50 x 50 x 3 - 750.ctrl3d",
+      "placement": [
+        -6.123233995736766e-17,
+        0.0,
+        1.0,
+        600.0,
+        0.0,
+        1.0,
+        0.0,
+        775.0,
+        -1.0,
+        0.0,
+        -6.123233995736766e-17,
+        0.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 6,
+      "name": "3 Rectangular tube 50 x 50 x 3 - 750 <2>",
+      "path": "table-frame.parts/3 Rectangular tube 50 x 50 x 3 - 750.ctrl3d",
+      "placement": [
+        6.123233995736766e-17,
+        0.0,
+        -1.0,
+        -600.0,
+        0.0,
+        1.0,
+        0.0,
+        775.0,
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        0.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 7,
+      "name": "4 Rectangular tube 50 x 50 x 3 - 750 <1>",
+      "path": "table-frame.parts/4 Rectangular tube 50 x 50 x 3 - 750.ctrl3d",
+      "placement": [
+        -6.123233995736766e-17,
+        0.0,
+        1.0,
+        -600.0,
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        375.0,
+        0.0,
+        1.0,
+        0.0,
+        -350.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 8,
+      "name": "4 Rectangular tube 50 x 50 x 3 - 750 <2>",
+      "path": "table-frame.parts/4 Rectangular tube 50 x 50 x 3 - 750.ctrl3d",
+      "placement": [
+        -6.123233995736766e-17,
+        0.0,
+        1.0,
+        600.0,
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        375.0,
+        0.0,
+        1.0,
+        0.0,
+        -350.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 9,
+      "name": "4 Rectangular tube 50 x 50 x 3 - 750 <3>",
+      "path": "table-frame.parts/4 Rectangular tube 50 x 50 x 3 - 750.ctrl3d",
+      "placement": [
+        -6.123233995736766e-17,
+        0.0,
+        1.0,
+        -600.0,
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        375.0,
+        0.0,
+        1.0,
+        0.0,
+        350.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 10,
+      "name": "4 Rectangular tube 50 x 50 x 3 - 750 <4>",
+      "path": "table-frame.parts/4 Rectangular tube 50 x 50 x 3 - 750.ctrl3d",
+      "placement": [
+        -6.123233995736766e-17,
+        0.0,
+        1.0,
+        600.0,
+        1.0,
+        0.0,
+        6.123233995736766e-17,
+        375.0,
+        0.0,
+        1.0,
+        0.0,
+        350.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 11,
+      "name": "5 Rectangular tube 50 x 50 x 3 - 650 <1>",
+      "path": "table-frame.parts/5 Rectangular tube 50 x 50 x 3 - 650.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        6.123233995736766e-17,
+        0.0,
+        -1.0,
+        150.0,
+        -1.0,
+        0.0,
+        -6.123233995736766e-17,
+        0.0
+      ]
+    },
+    {
+      "fixed": true,
+      "id": 12,
+      "name": "Welds <1>",
+      "path": "table-frame.parts/Welds.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "features": [],
+  "format": "ctrl3d",
+  "name": "table-frame",
+  "rollback": 4,
+  "type": "Assembly",
+  "units": "mm",
+  "version": 1
+}

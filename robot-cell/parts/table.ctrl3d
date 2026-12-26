@@ -1,0 +1,61 @@
+{
+  "appearance": {
+    "color": 9080982
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -250.0,
+            -350.0,
+            250.0,
+            -350.0
+          ],
+          [
+            250.0,
+            -350.0,
+            250.0,
+            350.0
+          ],
+          [
+            250.0,
+            350.0,
+            -250.0,
+            350.0
+          ],
+          [
+            -250.0,
+            350.0,
+            -250.0,
+            -350.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 400.0,
+        "sketch": 5.0
+      },
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Table",
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}
