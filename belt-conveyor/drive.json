@@ -1,0 +1,63 @@
+{
+ "braking": {
+  "energyPerCycle": 0.0,
+  "peakPower": 0.0
+ },
+ "cycleTime": 2.383,
+ "element": "-W1",
+ "elements": [
+  {
+   "peakIn": 1.619,
+   "peakOut": 1.302,
+   "peakSpeedIn": 909.457,
+   "rmsIn": 1.025,
+   "rmsOut": 0.938,
+   "tag": "-M1",
+   "use": 0.909,
+   "warnings": []
+  },
+  {
+   "peakIn": 1.302,
+   "peakOut": 4.998,
+   "peakSpeedIn": 909.457,
+   "rmsIn": 0.938,
+   "rmsOut": 3.582,
+   "tag": "-G1",
+   "use": 0.0,
+   "warnings": []
+  },
+  {
+   "peakIn": 4.998,
+   "peakOut": 150.739,
+   "peakSpeedIn": 227.364,
+   "rmsIn": 3.582,
+   "rmsOut": 107.215,
+   "tag": "-W1",
+   "use": 0.0,
+   "warnings": []
+  },
+  {
+   "peakIn": 150.739,
+   "peakOut": 150.739,
+   "peakSpeedIn": 0.75,
+   "rmsIn": 107.215,
+   "rmsOut": 107.215,
+   "tag": "-R1",
+   "use": 0.0,
+   "warnings": []
+  }
+ ],
+ "linear": true,
+ "motor": {
+  "inertia": 0.0025,
+  "inertiaRatio": 0.843,
+  "loadInertia": 0.0021085312500000006,
+  "meanPower": 46.4,
+  "meanSpeed": 432.5,
+  "peakPower": 154.2,
+  "peakSpeed": 909.5,
+  "peakTorque": 1.619,
+  "rmsTorque": 1.025
+ },
+ "warnings": []
+}

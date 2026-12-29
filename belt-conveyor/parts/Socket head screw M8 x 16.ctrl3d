@@ -1,0 +1,176 @@
+{
+  "appearance": {
+    "material": "steel",
+    "whole_in_sections": true
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            0.0,
+            8.0,
+            6.5,
+            8.0
+          ],
+          [
+            6.5,
+            8.0,
+            6.5,
+            0.0
+          ],
+          [
+            6.5,
+            0.0,
+            4.0,
+            0.0
+          ],
+          [
+            4.0,
+            0.0,
+            4.0,
+            -16.0
+          ],
+          [
+            4.0,
+            -16.0,
+            0.0,
+            -16.0
+          ],
+          [
+            0.0,
+            -16.0,
+            0.0,
+            8.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Revolve1",
+      "params": {
+        "angle": 360.0,
+        "axisDirX": 0.0,
+        "axisDirY": 1.0,
+        "axisX": 0.0,
+        "axisY": 0.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Revolve"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            3.464101615137755,
+            0.0,
+            1.7320508075688779,
+            3.0
+          ],
+          [
+            1.7320508075688779,
+            3.0,
+            -1.7320508075688767,
+            3.0000000000000004
+          ],
+          [
+            -1.7320508075688767,
+            3.0000000000000004,
+            -3.464101615137755,
+            4.2423009548996277e-16
+          ],
+          [
+            -3.464101615137755,
+            4.2423009548996277e-16,
+            -1.732050807568879,
+            -2.999999999999999
+          ],
+          [
+            -1.732050807568879,
+            -2.999999999999999,
+            1.7320508075688752,
+            -3.0000000000000018
+          ],
+          [
+            1.7320508075688752,
+            -3.0000000000000018,
+            3.464101615137755,
+            0.0
+          ]
+        ],
+        "offset": 8.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Cut1",
+      "params": {
+        "depth": 4.0
+      },
+      "sketches": [
+        7
+      ],
+      "type": "Cut"
+    },
+    {
+      "id": 9,
+      "name": "Sketch3",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": -16.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 10,
+      "name": "Thread1",
+      "params": {
+        "depth": 14.75,
+        "diameter": 8.0,
+        "flip": 1.0,
+        "pitch": 1.25
+      },
+      "sketches": [
+        9
+      ],
+      "type": "Thread"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "ISO 4762 - M8 x 16",
+  "rollback": 10,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

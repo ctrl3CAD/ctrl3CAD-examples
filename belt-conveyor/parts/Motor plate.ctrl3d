@@ -1,0 +1,179 @@
+{
+  "appearance": {
+    "color": 10134443,
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            547.7,
+            250.0,
+            767.7,
+            250.0
+          ],
+          [
+            767.7,
+            250.0,
+            767.7,
+            260.0
+          ],
+          [
+            767.7,
+            260.0,
+            547.7,
+            260.0
+          ],
+          [
+            547.7,
+            260.0,
+            547.7,
+            250.0
+          ]
+        ],
+        "offset": -240.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 490.0,
+        "sketch": 5.0
+      },
+      "type": "Extrude"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            595.2,
+            -232.0,
+            4.0
+          ],
+          [
+            720.2,
+            -232.0,
+            4.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 260.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Hole1",
+      "params": {
+        "diameter": 8.0,
+        "pitch": 1.25,
+        "sketch": 7.0,
+        "through": 1.0
+      },
+      "type": "Hole"
+    },
+    {
+      "id": 9,
+      "name": "Sketch3",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            595.2,
+            -132.0,
+            4.0
+          ],
+          [
+            720.2,
+            -132.0,
+            4.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 260.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 10,
+      "name": "Hole2",
+      "params": {
+        "diameter": 8.0,
+        "pitch": 1.25,
+        "sketch": 9.0,
+        "through": 1.0
+      },
+      "type": "Hole"
+    },
+    {
+      "id": 11,
+      "name": "Sketch4",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            557.7,
+            -220.0,
+            4.5
+          ],
+          [
+            557.7,
+            220.0,
+            4.5
+          ],
+          [
+            757.7,
+            -220.0,
+            4.5
+          ],
+          [
+            757.7,
+            220.0,
+            4.5
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 260.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 12,
+      "name": "Hole3",
+      "params": {
+        "diameter": 9.0,
+        "sketch": 11.0,
+        "through": 1.0
+      },
+      "type": "Hole"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Motor plate",
+  "rollback": 12,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

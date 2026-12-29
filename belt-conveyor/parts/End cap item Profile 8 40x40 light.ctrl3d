@@ -1,0 +1,97 @@
+{
+  "appearance": {
+    "color": 3948356,
+    "material": "abs"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [
+          [
+            -18.5,
+            -18.5,
+            -20.0,
+            -18.5,
+            -18.5,
+            -20.0
+          ],
+          [
+            18.5,
+            -18.5,
+            18.5,
+            -20.0,
+            20.0,
+            -18.5
+          ],
+          [
+            18.5,
+            18.5,
+            20.0,
+            18.5,
+            18.5,
+            20.0
+          ],
+          [
+            -18.5,
+            18.5,
+            -18.5,
+            20.0,
+            -20.0,
+            18.5
+          ]
+        ],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -18.5,
+            -20.0,
+            18.5,
+            -20.0
+          ],
+          [
+            20.0,
+            -18.5,
+            20.0,
+            18.5
+          ],
+          [
+            18.5,
+            20.0,
+            -18.5,
+            20.0
+          ],
+          [
+            -20.0,
+            18.5,
+            -20.0,
+            -18.5
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Cap",
+      "params": {
+        "depth": 3.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "End cap item Profile 8 40x40 light",
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

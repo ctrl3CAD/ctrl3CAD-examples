@@ -1,0 +1,69 @@
+{
+  "appearance": {
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sprocket 06B-1 z68",
+      "params": {
+        "american": 0.0,
+        "bore": 25.0,
+        "bush": 0.0,
+        "holeDiameter": 0.0,
+        "holes": 0.0,
+        "hub": 1.0,
+        "hubDiameter": 0.0,
+        "hubLength": 0.0,
+        "pitch": 9.525,
+        "setScrew": 0.0,
+        "shaft": 1.0,
+        "strands": 1.0,
+        "teeth": 68.0,
+        "wheel": 1.0
+      },
+      "type": "Gear"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Sprocket 06B-1 z68",
+  "properties": {
+    "Bore": "Ø25 H7, keyway DIN 6885 8 x 7 (hub 8 JS9, d + t2 = 28.3)",
+    "Chain": "06B-1",
+    "Description": "Sprocket 06B-1 z68",
+    "Gear kind": "sprocket",
+    "Gear row 01": "Chain ISO 606",
+    "Gear row 02": "Teeth z",
+    "Gear row 03": "Pitch p",
+    "Gear row 04": "Roller diameter d1",
+    "Gear row 05": "Pitch diameter d",
+    "Gear row 06": "Tip diameter da",
+    "Gear row 07": "da between",
+    "Gear row 08": "Root diameter df",
+    "Gear row 09": "Seat radius ri",
+    "Gear row 10": "Flank radius re",
+    "Gear row 11": "Seat angle",
+    "Gear row 12": "Tooth width bf1",
+    "Gear row 13": "Over pins Ø6.35",
+    "Gear table": "Sprocket data",
+    "Gear value 01": "06B-1",
+    "Gear value 02": "68",
+    "Gear value 03": "9.525",
+    "Gear value 04": "6.35",
+    "Gear value 05": "206.243",
+    "Gear value 06": "210.50",
+    "Gear value 07": "209.19 and 211.80",
+    "Gear value 08": "199.89 h11",
+    "Gear value 09": "3.207 to 3.335",
+    "Gear value 10": "53.34 to 244.04",
+    "Gear value 11": "118.7° to 138.7°",
+    "Gear value 12": "5.32 h14",
+    "Gear value 13": "212.593",
+    "Standard": "ISO 606",
+    "Teeth": "68"
+  },
+  "rollback": 5,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

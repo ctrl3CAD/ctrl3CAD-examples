@@ -1,0 +1,98 @@
+{
+  "appearance": {
+    "color": 10134443,
+    "material": "aluminium"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            755.0,
+            727.0,
+            4.5
+          ],
+          [
+            800.0,
+            727.0,
+            4.5
+          ],
+          [
+            830.0,
+            690.0,
+            4.5
+          ],
+          [
+            830.0,
+            660.0,
+            4.5
+          ],
+          [
+            860.5,
+            722.0,
+            5.5
+          ],
+          [
+            959.5,
+            722.0,
+            5.5
+          ],
+          [
+            910.0,
+            722.0,
+            20.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            740.0,
+            645.0,
+            985.0,
+            645.0
+          ],
+          [
+            985.0,
+            645.0,
+            985.0,
+            770.0
+          ],
+          [
+            985.0,
+            770.0,
+            740.0,
+            770.0
+          ],
+          [
+            740.0,
+            770.0,
+            740.0,
+            645.0
+          ]
+        ],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 10.0,
+        "sketch": 5.0
+      },
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Bearing plate, drive",
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

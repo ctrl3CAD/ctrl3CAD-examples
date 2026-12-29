@@ -1,0 +1,33 @@
+{
+ "centre": 457.7997386243761,
+ "centrifugal": 2.5550101684472653,
+ "chain": "06B-1",
+ "corrected_power": 0.518,
+ "dynamic_safety": 42.36915277387975,
+ "joint_pressure": 5.388863451456003,
+ "length_factor": 1.144066355858723,
+ "life": 100000.0,
+ "links": 140,
+ "lubrication": "oil bath or disc",
+ "mass": 0.546735,
+ "plate_power": 1.6080961470385047,
+ "power": 1.6080961470385047,
+ "problems": [],
+ "pull": 148.21676702176936,
+ "ratio": 4.0,
+ "ripple": 1.7026900316098215,
+ "roller_power": 28.12542879888707,
+ "slack": 6.768646123952241,
+ "static_safety": 60.04718749999999,
+ "strand_factor": 1.0,
+ "teeth": [
+  17,
+  68
+ ],
+ "tooth_factor": 1.1276363156883762,
+ "total": 210.05848399892434,
+ "use": 0.32212004297999036,
+ "velocity": 2.49634375,
+ "warnings": [],
+ "wrap": 160.58260295342006
+}

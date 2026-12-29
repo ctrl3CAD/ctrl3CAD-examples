@@ -1,0 +1,106 @@
+{
+  "appearance": {
+    "color": 10134443,
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            8.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 90.0,
+        "sketch": 5.0
+      },
+      "type": "Extrude"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 90.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Hole1",
+      "params": {
+        "depth": 20.0,
+        "diameter": 8.0,
+        "pitch": 1.25,
+        "sketch": 7.0
+      },
+      "type": "Hole"
+    },
+    {
+      "id": 9,
+      "name": "Sketch3",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 10,
+      "name": "Hole2",
+      "params": {
+        "depth": 20.0,
+        "diameter": 8.0,
+        "flip": 1.0,
+        "pitch": 1.25,
+        "sketch": 9.0
+      },
+      "type": "Hole"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Spacer 16 x 90, M8",
+  "rollback": 10,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

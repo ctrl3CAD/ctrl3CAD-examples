@@ -11,6 +11,7 @@ Models, assemblies, drawings and calculations to open in [ctrl3CAD](https://gith
 | [![](gear-pair/picture.jpg)](gear-pair) | **Helical gears.** 19 and 47 teeth in mesh, coupled so that they turn, rated to ISO 6336 | `gear-pair.ctrl3dasm`, `rating.json` |
 | [![](linear-axis/picture.jpg)](linear-axis) | **Linear axis.** Rails, carriages, a ball screw and sensors; stroke 600 mm, life and critical speed checked | `linear-axis.ctrl3dasm`, `checks.json` |
 | [![](robot-cell/picture.jpg)](robot-cell) | **Robot cell.** A KUKA KR 6 R900 takes a box from one place to another; its program in KRL | `robot-cell.ctrl3dasm`, `program/Main.src` |
+| [![](belt-conveyor/picture.jpg)](belt-conveyor) | **Belt conveyor.** An aluminium frame, a WEG motor of 0.37 kW and a roller chain 06B; the chain, the rollers and the boxes move together. The drive sized, a drawing with the parts list, two films | `belt-conveyor.ctrl3dasm`, `.ctrl3ddrw`, `.pdf`, `chain.json`, `drive.json`, `run.mp4`, `drive.mp4` |
 | [![](steel-hall/picture.jpg)](steel-hall) | **Steel hall 12 × 15 m.** Sections found by the program, joints, foundations, drawing, the calculation, and the structural model for a structural program | `Hall 12 x 15 m.ctrl3dasm`, `calculation.pdf`, `structural-model.ifc` |
 
 > The calculations show what the program does. They are not checked for any real use; have a real structure or machine checked by a qualified person.
@@ -22,6 +23,8 @@ Models, assemblies, drawings and calculations to open in [ctrl3CAD](https://gith
 ```
 python3 tools/make_examples.py path/to/ctrl3d-cli robot-cell
 ```
+
+`belt-conveyor` takes its motor and profiles from the library: put a clone of [ctrl3cad-library](https://github.com/ctrl3CAD/ctrl3cad-library) beside this repository, or give its folder in `CTRL3D_LIBRARY`.
 
 ## Adding one
 

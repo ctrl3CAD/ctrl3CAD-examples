@@ -1,0 +1,130 @@
+{
+  "appearance": {
+    "color": 13225682,
+    "material": "stainless"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -870.0,
+            747.0,
+            870.0,
+            747.0
+          ],
+          [
+            870.0,
+            747.0,
+            870.0,
+            752.0
+          ],
+          [
+            870.0,
+            752.0,
+            -870.0,
+            752.0
+          ],
+          [
+            -870.0,
+            752.0,
+            -870.0,
+            747.0
+          ]
+        ],
+        "offset": -160.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 320.0,
+        "sketch": 5.0
+      },
+      "type": "Extrude"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            -830.0,
+            -100.0,
+            4.5
+          ],
+          [
+            -830.0,
+            100.0,
+            4.5
+          ],
+          [
+            -270.0,
+            -100.0,
+            4.5
+          ],
+          [
+            -270.0,
+            100.0,
+            4.5
+          ],
+          [
+            270.0,
+            -100.0,
+            4.5
+          ],
+          [
+            270.0,
+            100.0,
+            4.5
+          ],
+          [
+            830.0,
+            -100.0,
+            4.5
+          ],
+          [
+            830.0,
+            100.0,
+            4.5
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 752.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Hole1",
+      "params": {
+        "diameter": 9.0,
+        "headAngle": 90.0,
+        "headDiameter": 18.4,
+        "holeType": 2.0,
+        "sketch": 7.0,
+        "through": 1.0
+      },
+      "type": "Hole"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Slider bed 1740 x 320 x 5",
+  "rollback": 8,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

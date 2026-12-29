@@ -1,0 +1,226 @@
+{
+  "appearance": {
+    "color": 13225426,
+    "material": "aluminium"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            0.0,
+            0.0,
+            40.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            40.0,
+            4.0
+          ],
+          [
+            40.0,
+            4.0,
+            4.0,
+            4.0
+          ],
+          [
+            4.0,
+            4.0,
+            4.0,
+            40.0
+          ],
+          [
+            4.0,
+            40.0,
+            0.0,
+            40.0
+          ],
+          [
+            0.0,
+            40.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "offset": -18.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Legs",
+      "params": {
+        "depth": 36.0
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            4.0,
+            4.0,
+            39.0,
+            4.0
+          ],
+          [
+            39.0,
+            4.0,
+            4.0,
+            39.0
+          ],
+          [
+            4.0,
+            39.0,
+            4.0,
+            4.0
+          ]
+        ],
+        "offset": -18.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Rib",
+      "params": {
+        "depth": 3.2399999999999998
+      },
+      "sketches": [
+        7
+      ],
+      "type": "Extrude"
+    },
+    {
+      "id": 9,
+      "name": "Sketch3",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            4.0,
+            4.0,
+            39.0,
+            4.0
+          ],
+          [
+            39.0,
+            4.0,
+            4.0,
+            39.0
+          ],
+          [
+            4.0,
+            39.0,
+            4.0,
+            4.0
+          ]
+        ],
+        "offset": 14.76,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 10,
+      "name": "Rib",
+      "params": {
+        "depth": 3.2399999999999998
+      },
+      "sketches": [
+        9
+      ],
+      "type": "Extrude"
+    },
+    {
+      "id": 11,
+      "name": "Sketch4",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            22.400000000000002,
+            0.0,
+            4.5
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 4.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 12,
+      "name": "Screw hole",
+      "params": {
+        "depth": 4.0
+      },
+      "sketches": [
+        11
+      ],
+      "type": "Cut"
+    },
+    {
+      "id": 13,
+      "name": "Sketch5",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            22.400000000000002,
+            4.5
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 4.0,
+        "plane": "Right"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 14,
+      "name": "Screw hole",
+      "params": {
+        "depth": 4.0
+      },
+      "sketches": [
+        13
+      ],
+      "type": "Cut"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Bracket 40 - M8",
+  "rollback": 14,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}
