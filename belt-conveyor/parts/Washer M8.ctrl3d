@@ -1,0 +1,50 @@
+{
+  "appearance": {
+    "material": "steel",
+    "whole_in_sections": true
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            8.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.2
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 1.6
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "ISO 7089 - M8",
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

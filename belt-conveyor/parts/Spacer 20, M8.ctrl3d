@@ -13,7 +13,7 @@
           [
             0.0,
             0.0,
-            8.0
+            10.0
           ]
         ],
         "constraints": [],
@@ -28,7 +28,7 @@
       "id": 6,
       "name": "Extrude1",
       "params": {
-        "depth": 90.0,
+        "depth": 52.5,
         "sketch": 5.0
       },
       "type": "Extrude"
@@ -48,7 +48,7 @@
         "constraints": [],
         "flipped": false,
         "lines": [],
-        "offset": 90.0,
+        "offset": 52.5,
         "plane": "Front"
       },
       "type": "Sketch"
@@ -63,43 +63,11 @@
         "sketch": 7.0
       },
       "type": "Hole"
-    },
-    {
-      "id": 9,
-      "name": "Sketch3",
-      "sketch": {
-        "arcs": [],
-        "circles": [
-          [
-            0.0,
-            0.0,
-            4.0
-          ]
-        ],
-        "constraints": [],
-        "flipped": false,
-        "lines": [],
-        "offset": 0.0,
-        "plane": "Front"
-      },
-      "type": "Sketch"
-    },
-    {
-      "id": 10,
-      "name": "Hole2",
-      "params": {
-        "depth": 20.0,
-        "diameter": 8.0,
-        "flip": 1.0,
-        "pitch": 1.25,
-        "sketch": 9.0
-      },
-      "type": "Hole"
     }
   ],
   "format": "ctrl3d",
-  "name": "Spacer 16 x 90, M8",
-  "rollback": 10,
+  "name": "Spacer 20, M8",
+  "rollback": 8,
   "type": "Part",
   "units": "mm",
   "version": 1

@@ -120,7 +120,7 @@
       "id": 12,
       "name": "Extrude4",
       "params": {
-        "depth": 620.0,
+        "depth": 720.0,
         "sketch": 11.0
       },
       "type": "Extrude"
@@ -135,31 +135,31 @@
         "flipped": false,
         "lines": [
           [
+            -14.0,
             -4.0,
-            8.5,
-            4.0,
-            8.5
+            -8.5,
+            -4.0
           ],
           [
-            4.0,
-            8.5,
-            4.0,
-            14.5
+            -8.5,
+            -4.0,
+            -8.5,
+            4.0
           ],
           [
+            -8.5,
             4.0,
-            14.5,
-            -4.0,
-            14.5
+            -14.0,
+            4.0
           ],
           [
-            -4.0,
-            14.5,
-            -4.0,
-            8.5
+            -14.0,
+            4.0,
+            -14.0,
+            -4.0
           ]
         ],
-        "offset": 324.0,
+        "offset": 403.0,
         "plane": "Front"
       },
       "type": "Sketch"
@@ -168,15 +168,46 @@
       "id": 14,
       "name": "Cut1",
       "params": {
-        "depth": 30.0,
+        "depth": 80.0,
         "sketch": 13.0
       },
       "type": "Cut"
+    },
+    {
+      "id": 15,
+      "name": "Sketch6",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            5.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 424.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 16,
+      "name": "Hole1",
+      "params": {
+        "depth": 22.0,
+        "diameter": 10.0,
+        "pitch": 1.5,
+        "sketch": 15.0
+      },
+      "type": "Hole"
     }
   ],
   "format": "ctrl3d",
   "name": "Roller, driven",
-  "rollback": 14,
+  "rollback": 16,
   "type": "Part",
   "units": "mm",
   "version": 1
