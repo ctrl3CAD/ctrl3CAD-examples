@@ -1,0 +1,69 @@
+{
+  "appearance": {
+    "color": 11569762
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -100.0,
+            0.0,
+            100.0,
+            0.0
+          ],
+          [
+            100.0,
+            0.0,
+            100.0,
+            140.0
+          ],
+          [
+            100.0,
+            140.0,
+            -100.0,
+            140.0
+          ],
+          [
+            -100.0,
+            140.0,
+            -100.0,
+            0.0
+          ]
+        ],
+        "offset": -110.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 220.0,
+        "sketch": 5.0
+      },
+      "type": "Extrude"
+    },
+    {
+      "id": 7,
+      "name": "Fillet1",
+      "params": {
+        "radius": 3.0
+      },
+      "type": "Fillet"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Box",
+  "rollback": 7,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

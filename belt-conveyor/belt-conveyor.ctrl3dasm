@@ -1,0 +1,5973 @@
+{
+  "components": [
+    {
+      "id": 1,
+      "name": "Frame: Post 1",
+      "path": "parts/item Profile 8 40x40 light - 707.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        0.0,
+        1.0,
+        40.0,
+        0.0,
+        -1.0,
+        0.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Frame: Cap 1",
+      "path": "parts/End cap item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        0.0,
+        1.0,
+        747.0,
+        0.0,
+        -1.0,
+        0.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Frame: Foot 1",
+      "path": "parts/Levelling foot 40.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Frame: Post 2",
+      "path": "parts/item Profile 8 40x40 light - 707.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        0.0,
+        1.0,
+        40.0,
+        0.0,
+        -1.0,
+        0.0,
+        220.0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Frame: Cap 2",
+      "path": "parts/End cap item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        0.0,
+        1.0,
+        747.0,
+        0.0,
+        -1.0,
+        0.0,
+        220.0
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Frame: Foot 2",
+      "path": "parts/Levelling foot 40.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Frame: Post 3",
+      "path": "parts/item Profile 8 40x40 light - 707.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        0.0,
+        1.0,
+        40.0,
+        0.0,
+        -1.0,
+        0.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Frame: Cap 3",
+      "path": "parts/End cap item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        0.0,
+        1.0,
+        747.0,
+        0.0,
+        -1.0,
+        0.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Frame: Foot 3",
+      "path": "parts/Levelling foot 40.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Frame: Post 4",
+      "path": "parts/item Profile 8 40x40 light - 707.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        0.0,
+        1.0,
+        40.0,
+        0.0,
+        -1.0,
+        0.0,
+        220.0
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Frame: Cap 4",
+      "path": "parts/End cap item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        0.0,
+        1.0,
+        747.0,
+        0.0,
+        -1.0,
+        0.0,
+        220.0
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Frame: Foot 4",
+      "path": "parts/Levelling foot 40.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Frame: Beam 1",
+      "path": "parts/item Profile 8 40x40 light - 1620.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -810.0,
+        0.0,
+        1.0,
+        0.0,
+        230.0,
+        -1.0,
+        0.0,
+        0.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Frame: Beam 2",
+      "path": "parts/item Profile 8 40x40 light - 400.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        230.0,
+        0.0,
+        0.0,
+        1.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Frame: Bracket 1",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -810.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Frame: Screw 1.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        1.0,
+        0.0,
+        254.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Frame: T-nut 1.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Frame: Screw 1.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -806.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Frame: T-nut 1.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -810.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Frame: Bracket 2",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -810.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Frame: Screw 2.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        -1.0,
+        0.0,
+        206.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Frame: T-nut 2.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Frame: Screw 2.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -806.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Frame: T-nut 2.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -810.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Frame: Bracket 3",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        1.0,
+        0.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Frame: Screw 3.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        254.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Frame: T-nut 3.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Frame: Screw 3.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        1.0,
+        0.0,
+        -196.0
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Frame: T-nut 3.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        1.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Frame: Bracket 4",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        1.0,
+        0.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Frame: Screw 4.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        206.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Frame: T-nut 4.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Frame: Screw 4.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        1.0,
+        0.0,
+        -196.0
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Frame: T-nut 4.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        1.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Frame: Bracket 5",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        810.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Frame: Screw 5.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        1.0,
+        0.0,
+        254.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Frame: T-nut 5.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Frame: Screw 5.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        806.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Frame: T-nut 5.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        810.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Frame: Bracket 6",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        810.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Frame: Screw 6.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        -1.0,
+        0.0,
+        206.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Frame: T-nut 6.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Frame: Screw 6.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        806.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Frame: T-nut 6.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        810.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Frame: Bracket 7",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        -1.0,
+        0.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Frame: Screw 7.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        254.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Frame: T-nut 7.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Frame: Screw 7.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        -1.0,
+        0.0,
+        196.0
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Frame: T-nut 7.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        -1.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Frame: Bracket 8",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        -1.0,
+        0.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Frame: Screw 8.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        206.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Frame: T-nut 8.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Frame: Screw 8.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        -1.0,
+        0.0,
+        196.0
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Frame: T-nut 8.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        -1.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Frame: Beam 3",
+      "path": "parts/item Profile 8 40x40 light - 1620.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -810.0,
+        0.0,
+        1.0,
+        0.0,
+        230.0,
+        -1.0,
+        0.0,
+        0.0,
+        220.0
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Frame: Beam 4",
+      "path": "parts/item Profile 8 40x40 light - 400.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        230.0,
+        0.0,
+        0.0,
+        1.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Frame: Bracket 9",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -810.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Frame: Screw 9.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        1.0,
+        0.0,
+        254.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Frame: T-nut 9.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Frame: Screw 9.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -806.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Frame: T-nut 9.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -810.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Frame: Bracket 10",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -810.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Frame: Screw 10.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        -1.0,
+        0.0,
+        206.0,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Frame: T-nut 10.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Frame: Screw 10.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -806.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Frame: T-nut 10.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -810.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Frame: Bracket 11",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        1.0,
+        0.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Frame: Screw 11.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        254.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Frame: T-nut 11.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Frame: Screw 11.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        1.0,
+        0.0,
+        -196.0
+      ]
+    },
+    {
+      "id": 71,
+      "name": "Frame: T-nut 11.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        1.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Frame: Bracket 12",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        1.0,
+        0.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Frame: Screw 12.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        206.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Frame: T-nut 12.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Frame: Screw 12.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        1.0,
+        0.0,
+        -196.0
+      ]
+    },
+    {
+      "id": 76,
+      "name": "Frame: T-nut 12.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        1.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Frame: Bracket 13",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        810.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Frame: Screw 13.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        1.0,
+        0.0,
+        254.0,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 79,
+      "name": "Frame: T-nut 13.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Frame: Screw 13.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        806.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 81,
+      "name": "Frame: T-nut 13.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        810.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Frame: Bracket 14",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        810.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 83,
+      "name": "Frame: Screw 14.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        -1.0,
+        0.0,
+        206.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Frame: T-nut 14.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 85,
+      "name": "Frame: Screw 14.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        806.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 86,
+      "name": "Frame: T-nut 14.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        810.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 87,
+      "name": "Frame: Bracket 15",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        -1.0,
+        0.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 88,
+      "name": "Frame: Screw 15.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        254.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 89,
+      "name": "Frame: T-nut 15.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 90,
+      "name": "Frame: Screw 15.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        -1.0,
+        0.0,
+        196.0
+      ]
+    },
+    {
+      "id": 91,
+      "name": "Frame: T-nut 15.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        1.0,
+        0.0,
+        0.0,
+        272.4,
+        0.0,
+        -1.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 92,
+      "name": "Frame: Bracket 16",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        -1.0,
+        0.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 93,
+      "name": "Frame: Screw 16.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        206.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 94,
+      "name": "Frame: T-nut 16.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        210.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Frame: Screw 16.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        -1.0,
+        0.0,
+        196.0
+      ]
+    },
+    {
+      "id": 96,
+      "name": "Frame: T-nut 16.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        -1.0,
+        0.0,
+        0.0,
+        187.6,
+        0.0,
+        -1.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 97,
+      "name": "Frame: Beam 5",
+      "path": "parts/item Profile 8 40x40 light - 1620.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -810.0,
+        0.0,
+        1.0,
+        0.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 98,
+      "name": "Frame: Beam 6",
+      "path": "parts/item Profile 8 40x40 light - 400.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        727.0,
+        0.0,
+        0.0,
+        1.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Frame: Bracket 17",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -810.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 100,
+      "name": "Frame: Screw 17.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        -1.0,
+        0.0,
+        703.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 101,
+      "name": "Frame: T-nut 17.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Frame: Screw 17.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -806.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Frame: T-nut 17.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -810.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Frame: Bracket 18",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        1.0,
+        0.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Frame: Screw 18.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        703.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 106,
+      "name": "Frame: T-nut 18.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 107,
+      "name": "Frame: Screw 18.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        1.0,
+        0.0,
+        -196.0
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Frame: T-nut 18.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        1.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Frame: Bracket 19",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        810.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Frame: Screw 19.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        -1.0,
+        0.0,
+        703.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 111,
+      "name": "Frame: T-nut 19.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 112,
+      "name": "Frame: Screw 19.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        806.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 113,
+      "name": "Frame: T-nut 19.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        810.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Frame: Bracket 20",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        -1.0,
+        0.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 115,
+      "name": "Frame: Screw 20.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        703.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 116,
+      "name": "Frame: T-nut 20.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 117,
+      "name": "Frame: Screw 20.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        -1.0,
+        0.0,
+        196.0
+      ]
+    },
+    {
+      "id": 118,
+      "name": "Frame: T-nut 20.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        -1.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 119,
+      "name": "Frame: Beam 7",
+      "path": "parts/item Profile 8 40x40 light - 1620.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -810.0,
+        0.0,
+        1.0,
+        0.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        220.0
+      ]
+    },
+    {
+      "id": 120,
+      "name": "Frame: Beam 8",
+      "path": "parts/item Profile 8 40x40 light - 400.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        727.0,
+        0.0,
+        0.0,
+        1.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 121,
+      "name": "Frame: Bracket 21",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -810.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 122,
+      "name": "Frame: Screw 21.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        -1.0,
+        0.0,
+        703.0,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 123,
+      "name": "Frame: T-nut 21.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -787.6,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 124,
+      "name": "Frame: Screw 21.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -806.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 125,
+      "name": "Frame: T-nut 21.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -810.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 126,
+      "name": "Frame: Bracket 22",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        1.0,
+        0.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 127,
+      "name": "Frame: Screw 22.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        703.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 128,
+      "name": "Frame: T-nut 22.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 129,
+      "name": "Frame: Screw 22.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        1.0,
+        0.0,
+        -196.0
+      ]
+    },
+    {
+      "id": 130,
+      "name": "Frame: T-nut 22.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        1.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 131,
+      "name": "Frame: Bracket 23",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        810.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 132,
+      "name": "Frame: Screw 23.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        -1.0,
+        0.0,
+        703.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 133,
+      "name": "Frame: T-nut 23.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        787.6,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 134,
+      "name": "Frame: Screw 23.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        806.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 135,
+      "name": "Frame: T-nut 23.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        810.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        0.0,
+        -1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 136,
+      "name": "Frame: Bracket 24",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        -1.0,
+        0.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 137,
+      "name": "Frame: Screw 24.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        703.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 138,
+      "name": "Frame: T-nut 24.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        -1.0,
+        0.0,
+        707.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 139,
+      "name": "Frame: Screw 24.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        -1.0,
+        0.0,
+        196.0
+      ]
+    },
+    {
+      "id": 140,
+      "name": "Frame: T-nut 24.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        -1.0,
+        0.0,
+        0.0,
+        684.6,
+        0.0,
+        -1.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 141,
+      "name": "Frame: Cross bar 9",
+      "path": "parts/item Profile 8 40x40 light - 400.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -270.0,
+        0.0,
+        1.0,
+        0.0,
+        727.0,
+        0.0,
+        0.0,
+        1.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 142,
+      "name": "Frame: Bracket 25",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        -290.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 143,
+      "name": "Frame: Screw 25.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        -294.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 144,
+      "name": "Frame: T-nut 25.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        -290.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 145,
+      "name": "Frame: Screw 25.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        -312.4,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        -196.0
+      ]
+    },
+    {
+      "id": 146,
+      "name": "Frame: T-nut 25.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        -312.4,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 147,
+      "name": "Frame: Bracket 26",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -250.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 148,
+      "name": "Frame: Screw 26.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -246.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 149,
+      "name": "Frame: T-nut 26.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -250.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 150,
+      "name": "Frame: Screw 26.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -227.6,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        -196.0
+      ]
+    },
+    {
+      "id": 151,
+      "name": "Frame: T-nut 26.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -227.6,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 152,
+      "name": "Frame: Bracket 27",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        -290.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 153,
+      "name": "Frame: Screw 27.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        -294.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 154,
+      "name": "Frame: T-nut 27.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        -290.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 155,
+      "name": "Frame: Screw 27.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        -312.4,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        196.0
+      ]
+    },
+    {
+      "id": 156,
+      "name": "Frame: T-nut 27.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        -312.4,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 157,
+      "name": "Frame: Bracket 28",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -250.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 158,
+      "name": "Frame: Screw 28.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -246.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 159,
+      "name": "Frame: T-nut 28.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -250.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 160,
+      "name": "Frame: Screw 28.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -227.6,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        196.0
+      ]
+    },
+    {
+      "id": 161,
+      "name": "Frame: T-nut 28.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -227.6,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 162,
+      "name": "Frame: Cross bar 10",
+      "path": "parts/item Profile 8 40x40 light - 400.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        270.0,
+        0.0,
+        1.0,
+        0.0,
+        727.0,
+        0.0,
+        0.0,
+        1.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 163,
+      "name": "Frame: Bracket 29",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 164,
+      "name": "Frame: Screw 29.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        246.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 165,
+      "name": "Frame: T-nut 29.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 166,
+      "name": "Frame: Screw 29.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        227.6,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        -196.0
+      ]
+    },
+    {
+      "id": 167,
+      "name": "Frame: T-nut 29.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        227.6,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 168,
+      "name": "Frame: Bracket 30",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        290.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 169,
+      "name": "Frame: Screw 30.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        294.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 170,
+      "name": "Frame: T-nut 30.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        290.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        1.0,
+        0.0,
+        0.0,
+        -177.6
+      ]
+    },
+    {
+      "id": 171,
+      "name": "Frame: Screw 30.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        312.4,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        -196.0
+      ]
+    },
+    {
+      "id": 172,
+      "name": "Frame: T-nut 30.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        312.4,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        -200.0
+      ]
+    },
+    {
+      "id": 173,
+      "name": "Frame: Bracket 31",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 174,
+      "name": "Frame: Screw 31.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        246.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 175,
+      "name": "Frame: T-nut 31.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        250.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 176,
+      "name": "Frame: Screw 31.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        227.6,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        196.0
+      ]
+    },
+    {
+      "id": 177,
+      "name": "Frame: T-nut 31.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        227.6,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 178,
+      "name": "Frame: Bracket 32",
+      "path": "parts/Bracket 40 - M8.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        290.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 179,
+      "name": "Frame: Screw 32.1",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        294.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 180,
+      "name": "Frame: T-nut 32.1",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        290.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        -1.0,
+        0.0,
+        0.0,
+        177.6
+      ]
+    },
+    {
+      "id": 181,
+      "name": "Frame: Screw 32.2",
+      "path": "parts/ISO 7380 - M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        312.4,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        196.0
+      ]
+    },
+    {
+      "id": 182,
+      "name": "Frame: T-nut 32.2",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        312.4,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "id": 183,
+      "name": "Slider bed",
+      "path": "parts/Slider bed 1740 x 320 x 5.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 184,
+      "name": "Bed screw",
+      "path": "parts/Countersunk screw M8 x 16.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        752.0,
+        0.0,
+        0.0,
+        1.0,
+        -100.0
+      ]
+    },
+    {
+      "id": 185,
+      "name": "T-nut, bed",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        1.0,
+        0.0,
+        0.0,
+        -100.0
+      ]
+    },
+    {
+      "id": 186,
+      "name": "Bed screw",
+      "path": "parts/Countersunk screw M8 x 16.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        752.0,
+        0.0,
+        0.0,
+        1.0,
+        100.0
+      ]
+    },
+    {
+      "id": 187,
+      "name": "T-nut, bed",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        1.0,
+        0.0,
+        0.0,
+        100.0
+      ]
+    },
+    {
+      "id": 188,
+      "name": "Bed screw",
+      "path": "parts/Countersunk screw M8 x 16.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -270.0,
+        0.0,
+        1.0,
+        0.0,
+        752.0,
+        0.0,
+        0.0,
+        1.0,
+        -100.0
+      ]
+    },
+    {
+      "id": 189,
+      "name": "T-nut, bed",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -270.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        1.0,
+        0.0,
+        0.0,
+        -100.0
+      ]
+    },
+    {
+      "id": 190,
+      "name": "Bed screw",
+      "path": "parts/Countersunk screw M8 x 16.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -270.0,
+        0.0,
+        1.0,
+        0.0,
+        752.0,
+        0.0,
+        0.0,
+        1.0,
+        100.0
+      ]
+    },
+    {
+      "id": 191,
+      "name": "T-nut, bed",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -270.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        1.0,
+        0.0,
+        0.0,
+        100.0
+      ]
+    },
+    {
+      "id": 192,
+      "name": "Bed screw",
+      "path": "parts/Countersunk screw M8 x 16.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        270.0,
+        0.0,
+        1.0,
+        0.0,
+        752.0,
+        0.0,
+        0.0,
+        1.0,
+        -100.0
+      ]
+    },
+    {
+      "id": 193,
+      "name": "T-nut, bed",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        270.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        1.0,
+        0.0,
+        0.0,
+        -100.0
+      ]
+    },
+    {
+      "id": 194,
+      "name": "Bed screw",
+      "path": "parts/Countersunk screw M8 x 16.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        270.0,
+        0.0,
+        1.0,
+        0.0,
+        752.0,
+        0.0,
+        0.0,
+        1.0,
+        100.0
+      ]
+    },
+    {
+      "id": 195,
+      "name": "T-nut, bed",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        270.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        1.0,
+        0.0,
+        0.0,
+        100.0
+      ]
+    },
+    {
+      "id": 196,
+      "name": "Bed screw",
+      "path": "parts/Countersunk screw M8 x 16.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        752.0,
+        0.0,
+        0.0,
+        1.0,
+        -100.0
+      ]
+    },
+    {
+      "id": 197,
+      "name": "T-nut, bed",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        1.0,
+        0.0,
+        0.0,
+        -100.0
+      ]
+    },
+    {
+      "id": 198,
+      "name": "Bed screw",
+      "path": "parts/Countersunk screw M8 x 16.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        752.0,
+        0.0,
+        0.0,
+        1.0,
+        100.0
+      ]
+    },
+    {
+      "id": 199,
+      "name": "T-nut, bed",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        1.0,
+        0.0,
+        0.0,
+        100.0
+      ]
+    },
+    {
+      "id": 200,
+      "name": "Side guide",
+      "path": "parts/Side guide 1600.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 201,
+      "name": "Guide screw",
+      "path": "parts/Button head screw M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -700.0,
+        0.0,
+        1.0,
+        0.0,
+        749.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 202,
+      "name": "T-nut, guide",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -700.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 203,
+      "name": "Guide screw",
+      "path": "parts/Button head screw M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -350.0,
+        0.0,
+        1.0,
+        0.0,
+        749.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 204,
+      "name": "T-nut, guide",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -350.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 205,
+      "name": "Guide screw",
+      "path": "parts/Button head screw M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        749.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 206,
+      "name": "T-nut, guide",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 207,
+      "name": "Guide screw",
+      "path": "parts/Button head screw M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        350.0,
+        0.0,
+        1.0,
+        0.0,
+        749.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 208,
+      "name": "T-nut, guide",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        350.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 209,
+      "name": "Guide screw",
+      "path": "parts/Button head screw M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        700.0,
+        0.0,
+        1.0,
+        0.0,
+        749.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 210,
+      "name": "T-nut, guide",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        700.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        0.0,
+        0.0,
+        1.0,
+        220.0
+      ]
+    },
+    {
+      "id": 211,
+      "name": "Side guide",
+      "path": "parts/Side guide 1600.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 212,
+      "name": "Guide screw",
+      "path": "parts/Button head screw M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -700.0,
+        0.0,
+        1.0,
+        0.0,
+        749.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 213,
+      "name": "T-nut, guide",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -700.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 214,
+      "name": "Guide screw",
+      "path": "parts/Button head screw M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -350.0,
+        0.0,
+        1.0,
+        0.0,
+        749.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 215,
+      "name": "T-nut, guide",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -350.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 216,
+      "name": "Guide screw",
+      "path": "parts/Button head screw M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        749.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 217,
+      "name": "T-nut, guide",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 218,
+      "name": "Guide screw",
+      "path": "parts/Button head screw M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        350.0,
+        0.0,
+        1.0,
+        0.0,
+        749.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 219,
+      "name": "T-nut, guide",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        350.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 220,
+      "name": "Guide screw",
+      "path": "parts/Button head screw M8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        700.0,
+        0.0,
+        1.0,
+        0.0,
+        749.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 221,
+      "name": "T-nut, guide",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        700.0,
+        0.0,
+        1.0,
+        0.0,
+        747.0,
+        0.0,
+        0.0,
+        1.0,
+        -220.0
+      ]
+    },
+    {
+      "id": 222,
+      "name": "Bearing plate",
+      "path": "parts/Bearing plate, drive.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        240.0
+      ]
+    },
+    {
+      "id": 223,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        755.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0
+      ]
+    },
+    {
+      "id": 224,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        755.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 225,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        800.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0
+      ]
+    },
+    {
+      "id": 226,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        800.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 227,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        0.0,
+        -1.0,
+        690.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0
+      ]
+    },
+    {
+      "id": 228,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        1.0,
+        0.0,
+        0.0,
+        690.0,
+        0.0,
+        1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 229,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        0.0,
+        -1.0,
+        660.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0
+      ]
+    },
+    {
+      "id": 230,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        1.0,
+        0.0,
+        0.0,
+        660.0,
+        0.0,
+        1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 231,
+      "name": "Bearing unit",
+      "path": "parts/Bearing unit UCFL 205.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        910.0,
+        1.0,
+        0.0,
+        0.0,
+        722.0,
+        0.0,
+        0.0,
+        1.0,
+        250.0
+      ]
+    },
+    {
+      "id": 232,
+      "name": "Bearing screw",
+      "path": "parts/Hexagon screw M10 x 30.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        860.5,
+        0.0,
+        0.0,
+        -1.0,
+        722.0,
+        0.0,
+        1.0,
+        0.0,
+        263.0
+      ]
+    },
+    {
+      "id": 233,
+      "name": "Bearing nut",
+      "path": "parts/Nut M10.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        860.5,
+        0.0,
+        0.0,
+        1.0,
+        722.0,
+        0.0,
+        -1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 234,
+      "name": "Bearing screw",
+      "path": "parts/Hexagon screw M10 x 30.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        959.5,
+        0.0,
+        0.0,
+        -1.0,
+        722.0,
+        0.0,
+        1.0,
+        0.0,
+        263.0
+      ]
+    },
+    {
+      "id": 235,
+      "name": "Bearing nut",
+      "path": "parts/Nut M10.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        959.5,
+        0.0,
+        0.0,
+        1.0,
+        722.0,
+        0.0,
+        -1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 236,
+      "name": "Bearing plate",
+      "path": "parts/Bearing plate, drive.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 237,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        755.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 238,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        755.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 239,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        800.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 240,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        800.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 241,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        0.0,
+        1.0,
+        690.0,
+        0.0,
+        -1.0,
+        0.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 242,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        1.0,
+        0.0,
+        0.0,
+        690.0,
+        0.0,
+        -1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 243,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        0.0,
+        1.0,
+        660.0,
+        0.0,
+        -1.0,
+        0.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 244,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        830.0,
+        1.0,
+        0.0,
+        0.0,
+        660.0,
+        0.0,
+        -1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 245,
+      "name": "Bearing unit",
+      "path": "parts/Bearing unit UCFL 205.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        910.0,
+        1.0,
+        0.0,
+        0.0,
+        722.0,
+        0.0,
+        0.0,
+        -1.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 246,
+      "name": "Bearing screw",
+      "path": "parts/Hexagon screw M10 x 30.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        860.5,
+        0.0,
+        0.0,
+        1.0,
+        722.0,
+        0.0,
+        -1.0,
+        0.0,
+        -263.0
+      ]
+    },
+    {
+      "id": 247,
+      "name": "Bearing nut",
+      "path": "parts/Nut M10.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        860.5,
+        0.0,
+        0.0,
+        -1.0,
+        722.0,
+        0.0,
+        1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 248,
+      "name": "Bearing screw",
+      "path": "parts/Hexagon screw M10 x 30.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        959.5,
+        0.0,
+        0.0,
+        1.0,
+        722.0,
+        0.0,
+        -1.0,
+        0.0,
+        -263.0
+      ]
+    },
+    {
+      "id": 249,
+      "name": "Bearing nut",
+      "path": "parts/Nut M10.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        959.5,
+        0.0,
+        0.0,
+        -1.0,
+        722.0,
+        0.0,
+        1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 250,
+      "name": "Bearing plate",
+      "path": "parts/Bearing plate, tail.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        250.0
+      ]
+    },
+    {
+      "id": 251,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -755.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0
+      ]
+    },
+    {
+      "id": 252,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -755.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 253,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -800.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0
+      ]
+    },
+    {
+      "id": 254,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -800.0,
+        0.0,
+        0.0,
+        -1.0,
+        727.0,
+        0.0,
+        1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 255,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        0.0,
+        -1.0,
+        690.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0
+      ]
+    },
+    {
+      "id": 256,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        1.0,
+        0.0,
+        0.0,
+        690.0,
+        0.0,
+        1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 257,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        0.0,
+        -1.0,
+        660.0,
+        0.0,
+        1.0,
+        0.0,
+        250.0
+      ]
+    },
+    {
+      "id": 258,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        -830.0,
+        1.0,
+        0.0,
+        0.0,
+        660.0,
+        0.0,
+        1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 259,
+      "name": "Bearing unit",
+      "path": "parts/Bearing unit UCFL 205.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        -910.0,
+        1.0,
+        0.0,
+        0.0,
+        722.0,
+        0.0,
+        0.0,
+        1.0,
+        250.0
+      ]
+    },
+    {
+      "id": 260,
+      "name": "Bearing screw",
+      "path": "parts/Hexagon screw M10 x 30.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -959.5,
+        0.0,
+        0.0,
+        -1.0,
+        722.0,
+        0.0,
+        1.0,
+        0.0,
+        263.0
+      ]
+    },
+    {
+      "id": 261,
+      "name": "Bearing nut",
+      "path": "parts/Nut M10.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -959.5,
+        0.0,
+        0.0,
+        1.0,
+        722.0,
+        0.0,
+        -1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 262,
+      "name": "Bearing screw",
+      "path": "parts/Hexagon screw M10 x 30.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -860.5,
+        0.0,
+        0.0,
+        -1.0,
+        722.0,
+        0.0,
+        1.0,
+        0.0,
+        263.0
+      ]
+    },
+    {
+      "id": 263,
+      "name": "Bearing nut",
+      "path": "parts/Nut M10.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -860.5,
+        0.0,
+        0.0,
+        1.0,
+        722.0,
+        0.0,
+        -1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 264,
+      "name": "Bearing plate",
+      "path": "parts/Bearing plate, tail.ctrl3d",
+      "placement": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 265,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -755.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 266,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -755.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 267,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -800.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 268,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -800.0,
+        0.0,
+        0.0,
+        1.0,
+        727.0,
+        0.0,
+        -1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 269,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        0.0,
+        1.0,
+        690.0,
+        0.0,
+        -1.0,
+        0.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 270,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        1.0,
+        0.0,
+        0.0,
+        690.0,
+        0.0,
+        -1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 271,
+      "name": "Plate screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -830.0,
+        0.0,
+        0.0,
+        1.0,
+        660.0,
+        0.0,
+        -1.0,
+        0.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 272,
+      "name": "T-nut, plate",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        -1.0,
+        -830.0,
+        1.0,
+        0.0,
+        0.0,
+        660.0,
+        0.0,
+        -1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 273,
+      "name": "Bearing unit",
+      "path": "parts/Bearing unit UCFL 205.ctrl3d",
+      "placement": [
+        0.0,
+        1.0,
+        0.0,
+        -910.0,
+        1.0,
+        0.0,
+        0.0,
+        722.0,
+        0.0,
+        0.0,
+        -1.0,
+        -250.0
+      ]
+    },
+    {
+      "id": 274,
+      "name": "Bearing screw",
+      "path": "parts/Hexagon screw M10 x 30.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -959.5,
+        0.0,
+        0.0,
+        1.0,
+        722.0,
+        0.0,
+        -1.0,
+        0.0,
+        -263.0
+      ]
+    },
+    {
+      "id": 275,
+      "name": "Bearing nut",
+      "path": "parts/Nut M10.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -959.5,
+        0.0,
+        0.0,
+        -1.0,
+        722.0,
+        0.0,
+        1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 276,
+      "name": "Bearing screw",
+      "path": "parts/Hexagon screw M10 x 30.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -860.5,
+        0.0,
+        0.0,
+        1.0,
+        722.0,
+        0.0,
+        -1.0,
+        0.0,
+        -263.0
+      ]
+    },
+    {
+      "id": 277,
+      "name": "Bearing nut",
+      "path": "parts/Nut M10.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -860.5,
+        0.0,
+        0.0,
+        -1.0,
+        722.0,
+        0.0,
+        1.0,
+        0.0,
+        -240.0
+      ]
+    },
+    {
+      "id": 278,
+      "name": "Geared motor",
+      "path": "parts/Geared motor NORD SK 92172.1 A.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        910.0,
+        -1.0,
+        0.0,
+        0.0,
+        722.0,
+        0.0,
+        0.0,
+        -1.0,
+        304.5
+      ]
+    },
+    {
+      "id": 279,
+      "name": "Torque arm",
+      "path": "parts/Torque arm.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 280,
+      "name": "Arm screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        963.0,
+        0.0,
+        0.0,
+        1.0,
+        722.0,
+        0.0,
+        -1.0,
+        0.0,
+        296.5
+      ]
+    },
+    {
+      "id": 281,
+      "name": "Arm screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        857.0,
+        0.0,
+        0.0,
+        1.0,
+        722.0,
+        0.0,
+        -1.0,
+        0.0,
+        296.5
+      ]
+    },
+    {
+      "id": 282,
+      "name": "Arm screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        910.0,
+        0.0,
+        0.0,
+        1.0,
+        775.0,
+        0.0,
+        -1.0,
+        0.0,
+        296.5
+      ]
+    },
+    {
+      "id": 283,
+      "name": "Arm screw",
+      "path": "parts/Button head screw M8 x 20.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        910.0,
+        0.0,
+        0.0,
+        1.0,
+        669.0,
+        0.0,
+        -1.0,
+        0.0,
+        296.5
+      ]
+    },
+    {
+      "id": 284,
+      "name": "T-nut, arm",
+      "path": "parts/T-nut M8 - slot 8.2 item Profile 8 40x40 light.ctrl3d",
+      "placement": [
+        0.0,
+        0.0,
+        1.0,
+        830.0,
+        1.0,
+        0.0,
+        0.0,
+        620.0,
+        0.0,
+        1.0,
+        0.0,
+        240.0
+      ]
+    },
+    {
+      "id": 285,
+      "name": "Arm spacer",
+      "path": "parts/Spacer 20, M8.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        620.0,
+        0.0,
+        0.0,
+        1.0,
+        240.0
+      ]
+    },
+    {
+      "id": 286,
+      "name": "Rubber bushing",
+      "path": "parts/Rubber bushing 30 x 8 x 12.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        1.0,
+        0.0,
+        620.0,
+        0.0,
+        0.0,
+        1.0,
+        292.5
+      ]
+    },
+    {
+      "id": 287,
+      "name": "Arm washer",
+      "path": "parts/Washer M8.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        0.0,
+        -1.0,
+        620.0,
+        0.0,
+        1.0,
+        0.0,
+        304.5
+      ]
+    },
+    {
+      "id": 288,
+      "name": "Arm bolt",
+      "path": "parts/Socket head screw M8 x 30.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        830.0,
+        0.0,
+        0.0,
+        -1.0,
+        620.0,
+        0.0,
+        1.0,
+        0.0,
+        306.1
+      ]
+    },
+    {
+      "id": 289,
+      "name": "Sleeve",
+      "path": "parts/Sleeve 32 x 25.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        910.0,
+        0.0,
+        1.0,
+        0.0,
+        722.0,
+        0.0,
+        0.0,
+        1.0,
+        285.8
+      ]
+    },
+    {
+      "id": 290,
+      "name": "Driven roller",
+      "path": "parts/Roller, driven.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        910.0,
+        0.0,
+        1.0,
+        0.0,
+        722.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 291,
+      "name": "Tail roller",
+      "path": "parts/Roller, tail.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -910.0,
+        0.0,
+        1.0,
+        0.0,
+        722.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 292,
+      "name": "Conveyor belt",
+      "path": "parts/Conveyor belt.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 293,
+      "name": "Box 1",
+      "path": "parts/Box.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -50.0,
+        0.0,
+        1.0,
+        0.0,
+        755.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 294,
+      "name": "Box 2",
+      "path": "parts/Box.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -400.0,
+        0.0,
+        1.0,
+        0.0,
+        755.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 295,
+      "name": "Box 3",
+      "path": "parts/Box.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        -750.0,
+        0.0,
+        1.0,
+        0.0,
+        755.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 296,
+      "name": "Key",
+      "path": "parts/Key 8 x 7 x 80.ctrl3d",
+      "placement": [
+        0.0,
+        -1.0,
+        0.0,
+        901.5,
+        0.0,
+        0.0,
+        -1.0,
+        722.0,
+        1.0,
+        0.0,
+        0.0,
+        363.0
+      ]
+    },
+    {
+      "id": 297,
+      "name": "Shaft disc",
+      "path": "parts/Shaft disc 40 x 10.5.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        910.0,
+        0.0,
+        1.0,
+        0.0,
+        722.0,
+        0.0,
+        0.0,
+        1.0,
+        427.0
+      ]
+    },
+    {
+      "id": 298,
+      "name": "Shaft screw",
+      "path": "parts/Hexagon screw M10 x 25.ctrl3d",
+      "placement": [
+        1.0,
+        0.0,
+        0.0,
+        910.0,
+        0.0,
+        0.0,
+        -1.0,
+        722.0,
+        0.0,
+        1.0,
+        0.0,
+        432.0
+      ]
+    }
+  ],
+  "features": [],
+  "format": "ctrl3d",
+  "joints": [
+    {
+      "base": 1,
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "high": 1000000.0,
+      "id": 1,
+      "low": -1000000.0,
+      "moving": 290,
+      "name": "Driven roller",
+      "point": [
+        1740.0,
+        -220.0,
+        682.0
+      ],
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        1740.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0,
+        0.0,
+        1.0,
+        0.0,
+        682.0
+      ],
+      "type": "Revolute",
+      "value": 0.0
+    },
+    {
+      "base": 1,
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "driver": 1,
+      "high": 1000000.0,
+      "id": 2,
+      "low": -1000000.0,
+      "moving": 296,
+      "name": "Key",
+      "offset": 0.0,
+      "point": [
+        1740.0,
+        -220.0,
+        682.0
+      ],
+      "ratio": 1.0,
+      "rest": [
+        0.0,
+        -1.0,
+        0.0,
+        1731.5,
+        -1.0,
+        0.0,
+        0.0,
+        -583.0,
+        0.0,
+        0.0,
+        -1.0,
+        682.0
+      ],
+      "type": "Revolute",
+      "value": 0.0
+    },
+    {
+      "base": 1,
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "driver": 1,
+      "high": 1000000.0,
+      "id": 3,
+      "low": -1000000.0,
+      "moving": 297,
+      "name": "Shaft disc",
+      "offset": 0.0,
+      "point": [
+        1740.0,
+        -220.0,
+        682.0
+      ],
+      "ratio": 1.0,
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        1740.0,
+        0.0,
+        0.0,
+        -1.0,
+        -647.0,
+        0.0,
+        1.0,
+        0.0,
+        682.0
+      ],
+      "type": "Revolute",
+      "value": 0.0
+    },
+    {
+      "base": 1,
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "driver": 1,
+      "high": 1000000.0,
+      "id": 4,
+      "low": -1000000.0,
+      "moving": 298,
+      "name": "Shaft screw",
+      "offset": 0.0,
+      "point": [
+        1740.0,
+        -220.0,
+        682.0
+      ],
+      "ratio": 1.0,
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        1740.0,
+        0.0,
+        -1.0,
+        0.0,
+        -652.0,
+        0.0,
+        0.0,
+        -1.0,
+        682.0
+      ],
+      "type": "Revolute",
+      "value": 0.0
+    },
+    {
+      "base": 1,
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "driver": 1,
+      "high": 1000000.0,
+      "id": 5,
+      "low": -1000000.0,
+      "moving": 291,
+      "name": "Tail roller",
+      "offset": 0.0,
+      "point": [
+        -80.0,
+        -220.0,
+        682.0
+      ],
+      "ratio": 1.0,
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        -80.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0,
+        0.0,
+        1.0,
+        0.0,
+        682.0
+      ],
+      "type": "Revolute",
+      "value": 0.0
+    },
+    {
+      "base": 1,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "driver": 1,
+      "high": 860.0,
+      "id": 6,
+      "low": 0.0,
+      "moving": 293,
+      "name": "Box 1",
+      "offset": 0.0,
+      "point": [
+        830.0,
+        -220.0,
+        707.0
+      ],
+      "ratio": -0.5497787143782138,
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        780.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0,
+        0.0,
+        1.0,
+        0.0,
+        715.0
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    },
+    {
+      "base": 1,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "driver": 1,
+      "high": 860.0,
+      "id": 7,
+      "low": 0.0,
+      "moving": 294,
+      "name": "Box 2",
+      "offset": 0.0,
+      "point": [
+        830.0,
+        -220.0,
+        707.0
+      ],
+      "ratio": -0.5497787143782138,
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        430.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0,
+        0.0,
+        1.0,
+        0.0,
+        715.0
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    },
+    {
+      "base": 1,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "driver": 1,
+      "high": 860.0,
+      "id": 8,
+      "low": 0.0,
+      "moving": 295,
+      "name": "Box 3",
+      "offset": 0.0,
+      "point": [
+        830.0,
+        -220.0,
+        707.0
+      ],
+      "ratio": -0.5497787143782138,
+      "rest": [
+        1.0,
+        0.0,
+        0.0,
+        80.0,
+        0.0,
+        0.0,
+        -1.0,
+        -220.0,
+        0.0,
+        1.0,
+        0.0,
+        715.0
+      ],
+      "type": "Prismatic",
+      "value": 0.0
+    }
+  ],
+  "name": "Belt conveyor",
+  "properties": {
+    "Motion Drive": "motion|Drive\nelement|-M1|motor|asynchronous||||J=0.00033|Mmax=4.1|P=0.18|n=1386|nN=1386|nmax=1500\nelement|-G1|gearbox|bevel|-M1|Geared motor||T2N=18.9|eta=0.94|i=15.23\nelement|-W1|belt|toothed belt|-G1|||d=63|eta=0.95\nelement|-R1|linear load|load|-W1|||m=34|mu=0.35\n",
+    "ProfileFrame:Frame": "{\"across\":2,\"at\":[0.0,0.0,0.0],\"beam\":{\"values\":{\"area\":646.0,\"chamber\":7.35,\"core\":6.8,\"corner\":1.5,\"height\":40.0,\"inner\":19.9,\"it\":13600.0,\"ix\":90000.0,\"iy\":90000.0,\"lip\":4.4,\"massPerMetre\":1.74,\"module\":40.0,\"shoulder\":3.76,\"slot\":8.2,\"slotDepth\":12.2,\"wall\":1.35,\"width\":40.0},\"words\":\"item|Profile 8 40x40 light|0.0.026.33|Line 8|M8|Aluminium, anodized\"},\"caps\":true,\"depth\":480.0,\"feet\":true,\"flat\":false,\"height\":750.0,\"levels\":[],\"load\":400.0,\"lowest\":250.0,\"post\":{\"values\":{\"area\":646.0,\"chamber\":7.35,\"core\":6.8,\"corner\":1.5,\"height\":40.0,\"inner\":19.9,\"it\":13600.0,\"ix\":90000.0,\"iy\":90000.0,\"lip\":4.4,\"massPerMetre\":1.74,\"module\":40.0,\"shoulder\":3.76,\"slot\":8.2,\"slotDepth\":12.2,\"wall\":1.35,\"width\":40.0},\"words\":\"item|Profile 8 40x40 light|0.0.026.33|Line 8|M8|Aluminium, anodized\"},\"stock\":6000.0,\"width\":1700.0}",
+    "Study Run": "study|Run\ndrive|Drive\nprofile|-W1|850|0.3|0.5|0|0|0.5|0|1|0\nfps|30\nbind|1|-M1|angle|-0.0656598818|0\n"
+  },
+  "rollback": 4,
+  "type": "Assembly",
+  "units": "mm",
+  "version": 1
+}

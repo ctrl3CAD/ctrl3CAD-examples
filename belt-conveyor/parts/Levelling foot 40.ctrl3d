@@ -1,0 +1,107 @@
+{
+  "appearance": {
+    "color": 9080985,
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            22.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Pad",
+      "params": {
+        "depth": 8.8
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            9.9
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 8.8,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Neck",
+      "params": {
+        "depth": 8.0
+      },
+      "sketches": [
+        7
+      ],
+      "type": "Extrude"
+    },
+    {
+      "id": 9,
+      "name": "Sketch3",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            3.4
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 16.8,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 10,
+      "name": "Thread",
+      "params": {
+        "depth": 40.2
+      },
+      "sketches": [
+        9
+      ],
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Levelling foot 40",
+  "rollback": 10,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

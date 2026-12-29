@@ -1,0 +1,107 @@
+{
+  "appearance": {
+    "color": 9080985,
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            9.549999999999999,
+            -4.4,
+            9.549999999999999,
+            -7.86
+          ],
+          [
+            9.549999999999999,
+            -7.86,
+            6.21,
+            -11.2
+          ],
+          [
+            6.21,
+            -11.2,
+            -6.21,
+            -11.2
+          ],
+          [
+            -6.21,
+            -11.2,
+            -9.549999999999999,
+            -7.86
+          ],
+          [
+            -9.549999999999999,
+            -7.86,
+            -9.549999999999999,
+            -4.4
+          ],
+          [
+            -9.549999999999999,
+            -4.4,
+            9.549999999999999,
+            -4.4
+          ]
+        ],
+        "offset": -8.955,
+        "plane": "Right"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Nut",
+      "params": {
+        "depth": 17.91
+      },
+      "sketches": [
+        5
+      ],
+      "type": "Extrude"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": -4.4,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Thread",
+      "params": {
+        "depth": 7.799999999999999
+      },
+      "sketches": [
+        7
+      ],
+      "type": "Cut"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "T-nut M8 - slot 8.2 item Profile 8 40x40 light",
+  "rollback": 8,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

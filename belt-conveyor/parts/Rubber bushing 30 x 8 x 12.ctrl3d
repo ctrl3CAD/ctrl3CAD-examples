@@ -1,0 +1,48 @@
+{
+  "appearance": {
+    "color": 2763306,
+    "material": "rubber"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            15.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.25
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 12.0,
+        "sketch": 5.0
+      },
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Rubber bushing 30 x 8 x 12",
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

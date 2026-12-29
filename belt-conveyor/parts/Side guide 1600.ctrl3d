@@ -1,0 +1,124 @@
+{
+  "appearance": {
+    "color": 13225682,
+    "material": "stainless"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [],
+        "constraints": [],
+        "flipped": false,
+        "lines": [
+          [
+            -163.0,
+            747.0,
+            -235.0,
+            747.0
+          ],
+          [
+            -235.0,
+            747.0,
+            -235.0,
+            749.0
+          ],
+          [
+            -235.0,
+            749.0,
+            -165.0,
+            749.0
+          ],
+          [
+            -165.0,
+            749.0,
+            -165.0,
+            802.0
+          ],
+          [
+            -165.0,
+            802.0,
+            -163.0,
+            802.0
+          ],
+          [
+            -163.0,
+            802.0,
+            -163.0,
+            747.0
+          ]
+        ],
+        "offset": -800.0,
+        "plane": "Right"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 1600.0,
+        "sketch": 5.0
+      },
+      "type": "Extrude"
+    },
+    {
+      "id": 7,
+      "name": "Sketch2",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            -700.0,
+            -220.0,
+            4.5
+          ],
+          [
+            -350.0,
+            -220.0,
+            4.5
+          ],
+          [
+            0.0,
+            -220.0,
+            4.5
+          ],
+          [
+            350.0,
+            -220.0,
+            4.5
+          ],
+          [
+            700.0,
+            -220.0,
+            4.5
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 749.0,
+        "plane": "Top"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 8,
+      "name": "Hole1",
+      "params": {
+        "diameter": 9.0,
+        "sketch": 7.0,
+        "through": 1.0
+      },
+      "type": "Hole"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Side guide 1600",
+  "rollback": 8,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

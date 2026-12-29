@@ -1,0 +1,48 @@
+{
+  "appearance": {
+    "color": 10134443,
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            16.0
+          ],
+          [
+            0.0,
+            0.0,
+            12.5
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 16.19999999999999,
+        "sketch": 5.0
+      },
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Sleeve 32 x 25",
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}

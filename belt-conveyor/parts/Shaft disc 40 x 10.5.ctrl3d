@@ -1,0 +1,48 @@
+{
+  "appearance": {
+    "color": 10134443,
+    "material": "steel"
+  },
+  "features": [
+    {
+      "id": 5,
+      "name": "Sketch1",
+      "sketch": {
+        "arcs": [],
+        "circles": [
+          [
+            0.0,
+            0.0,
+            20.0
+          ],
+          [
+            0.0,
+            0.0,
+            5.25
+          ]
+        ],
+        "constraints": [],
+        "flipped": false,
+        "lines": [],
+        "offset": 0.0,
+        "plane": "Front"
+      },
+      "type": "Sketch"
+    },
+    {
+      "id": 6,
+      "name": "Extrude1",
+      "params": {
+        "depth": 5.0,
+        "sketch": 5.0
+      },
+      "type": "Extrude"
+    }
+  ],
+  "format": "ctrl3d",
+  "name": "Shaft disc 40 x 10.5",
+  "rollback": 6,
+  "type": "Part",
+  "units": "mm",
+  "version": 1
+}
